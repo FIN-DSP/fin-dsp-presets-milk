@@ -1,0 +1,3588 @@
+{
+ "version": 1,
+ "count": 895,
+ "source": "zz-plant/stims public/milkdrop-presets/libraries/projectm-cream-of-the-crop (projectM Cream of the Crop)",
+ "license": "MilkDrop presets as distributed by stims/projectM (see README)",
+ "presets": [
+  {
+   "name": "$$$ Royal - Mashup (102)",
+   "file": "cotc-royal-mashup-102.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (103)",
+   "file": "cotc-royal-mashup-103.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (104)",
+   "file": "cotc-royal-mashup-104.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (115)",
+   "file": "cotc-royal-mashup-115.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (127)",
+   "file": "cotc-royal-mashup-127.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (130)",
+   "file": "cotc-royal-mashup-130.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (131)",
+   "file": "cotc-royal-mashup-131.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (155)",
+   "file": "cotc-royal-mashup-155.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (157)",
+   "file": "cotc-royal-mashup-157.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (160)",
+   "file": "cotc-royal-mashup-160.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (162)",
+   "file": "cotc-royal-mashup-162.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (168)",
+   "file": "cotc-royal-mashup-168.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (183)",
+   "file": "cotc-royal-mashup-183.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (189)",
+   "file": "cotc-royal-mashup-189.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (190)",
+   "file": "cotc-royal-mashup-190.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (192)",
+   "file": "cotc-royal-mashup-192.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (21)",
+   "file": "cotc-royal-mashup-21.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (215)",
+   "file": "cotc-royal-mashup-215.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (270)",
+   "file": "cotc-royal-mashup-270.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (276)",
+   "file": "cotc-royal-mashup-276-isosceles-edit.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (276)",
+   "file": "cotc-royal-mashup-276.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (28)",
+   "file": "cotc-royal-mashup-28.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (29)",
+   "file": "cotc-royal-mashup-29.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (290)",
+   "file": "cotc-royal-mashup-290.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (291)",
+   "file": "cotc-royal-mashup-291.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (376)",
+   "file": "cotc-royal-mashup-376.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (377)",
+   "file": "cotc-royal-mashup-377.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (380)",
+   "file": "cotc-royal-mashup-380.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (381)",
+   "file": "cotc-royal-mashup-381.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (382)",
+   "file": "cotc-royal-mashup-382.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (385)",
+   "file": "cotc-royal-mashup-385-isosceles-edit.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (395)",
+   "file": "cotc-royal-mashup-395.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (40)",
+   "file": "cotc-royal-mashup-40.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (405)",
+   "file": "cotc-royal-mashup-405.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (444)",
+   "file": "cotc-royal-mashup-444.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (484)",
+   "file": "cotc-royal-mashup-484.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (505)",
+   "file": "cotc-royal-mashup-505.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (509)",
+   "file": "cotc-royal-mashup-509.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (524)",
+   "file": "cotc-royal-mashup-524.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (58)",
+   "file": "cotc-royal-mashup-58.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (59)",
+   "file": "cotc-royal-mashup-59.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (62)",
+   "file": "cotc-royal-mashup-62.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (69)",
+   "file": "cotc-royal-mashup-69.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (83)",
+   "file": "cotc-royal-mashup-83.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (85)",
+   "file": "cotc-royal-mashup-85.milk"
+  },
+  {
+   "name": "$$$ Royal - Mashup (96)",
+   "file": "cotc-royal-mashup-96.milk"
+  },
+  {
+   "name": "101",
+   "file": "cotc-101.milk"
+  },
+  {
+   "name": "102",
+   "file": "cotc-102.milk"
+  },
+  {
+   "name": "103",
+   "file": "cotc-103.milk"
+  },
+  {
+   "name": "13",
+   "file": "cotc-13.milk"
+  },
+  {
+   "name": "138",
+   "file": "cotc-138.milk"
+  },
+  {
+   "name": "14",
+   "file": "cotc-14.milk"
+  },
+  {
+   "name": "141",
+   "file": "cotc-141.milk"
+  },
+  {
+   "name": "145",
+   "file": "cotc-145.milk"
+  },
+  {
+   "name": "146",
+   "file": "cotc-146.milk"
+  },
+  {
+   "name": "16",
+   "file": "cotc-16.milk"
+  },
+  {
+   "name": "170",
+   "file": "cotc-170.milk"
+  },
+  {
+   "name": "174",
+   "file": "cotc-174.milk"
+  },
+  {
+   "name": "19",
+   "file": "cotc-19.milk"
+  },
+  {
+   "name": "22",
+   "file": "cotc-22.milk"
+  },
+  {
+   "name": "220",
+   "file": "cotc-220.milk"
+  },
+  {
+   "name": "228",
+   "file": "cotc-228.milk"
+  },
+  {
+   "name": "234",
+   "file": "cotc-234.milk"
+  },
+  {
+   "name": "288",
+   "file": "cotc-288.milk"
+  },
+  {
+   "name": "305",
+   "file": "cotc-305.milk"
+  },
+  {
+   "name": "307",
+   "file": "cotc-307.milk"
+  },
+  {
+   "name": "308",
+   "file": "cotc-308.milk"
+  },
+  {
+   "name": "310",
+   "file": "cotc-310.milk"
+  },
+  {
+   "name": "312",
+   "file": "cotc-312.milk"
+  },
+  {
+   "name": "313",
+   "file": "cotc-313.milk"
+  },
+  {
+   "name": "314",
+   "file": "cotc-314.milk"
+  },
+  {
+   "name": "315",
+   "file": "cotc-315.milk"
+  },
+  {
+   "name": "316",
+   "file": "cotc-316.milk"
+  },
+  {
+   "name": "317",
+   "file": "cotc-317.milk"
+  },
+  {
+   "name": "318",
+   "file": "cotc-318.milk"
+  },
+  {
+   "name": "338",
+   "file": "cotc-338.milk"
+  },
+  {
+   "name": "34",
+   "file": "cotc-34.milk"
+  },
+  {
+   "name": "345",
+   "file": "cotc-345.milk"
+  },
+  {
+   "name": "367",
+   "file": "cotc-367.milk"
+  },
+  {
+   "name": "368",
+   "file": "cotc-368.milk"
+  },
+  {
+   "name": "370",
+   "file": "cotc-370.milk"
+  },
+  {
+   "name": "372",
+   "file": "cotc-372.milk"
+  },
+  {
+   "name": "414",
+   "file": "cotc-414.milk"
+  },
+  {
+   "name": "414 bowel rebranding pr skinned to the teeth",
+   "file": "cotc-414-bowel-rebranding-pr-skinned-to-the-teeth.milk"
+  },
+  {
+   "name": "414 bowel rebranding pr skinned to the teeth loadus",
+   "file": "cotc-414-bowel-rebranding-pr-skinned-to-the-teeth-loadus.milk"
+  },
+  {
+   "name": "414 bowel rebranding pr skinned to the teeth loadus morons like me who indulge in crying wolf chicken little paradigms",
+   "file": "cotc-414-bowel-rebranding-pr-skinned-to-the-teeth-loadus-morons-like-me-who-indulge-in-crying-wo.milk"
+  },
+  {
+   "name": "414 bowel rebranding pr skinned to the teeth loadus morons who don't think things are going to collapse",
+   "file": "cotc-414-bowel-rebranding-pr-skinned-to-the-teeth-loadus-morons-who-don-t-think-things-are-going.milk"
+  },
+  {
+   "name": "414 bowel rebranding pr skinned to the teeth loadus veracruz",
+   "file": "cotc-414-bowel-rebranding-pr-skinned-to-the-teeth-loadus-veracruz.milk"
+  },
+  {
+   "name": "423",
+   "file": "cotc-423.milk"
+  },
+  {
+   "name": "429",
+   "file": "cotc-429.milk"
+  },
+  {
+   "name": "455",
+   "file": "cotc-455.milk"
+  },
+  {
+   "name": "53",
+   "file": "cotc-53.milk"
+  },
+  {
+   "name": "79",
+   "file": "cotc-79.milk"
+  },
+  {
+   "name": "96",
+   "file": "cotc-96.milk"
+  },
+  {
+   "name": "98",
+   "file": "cotc-98.milk"
+  },
+  {
+   "name": "99",
+   "file": "cotc-99.milk"
+  },
+  {
+   "name": "A Bit Storm Effected by AdamFX 2 shadowharlequin - bit storm Ft dancing petals",
+   "file": "cotc-a-bit-storm-effected-by-adamfx-2-shadowharlequin-bit-storm-ft-dancing-petals.milk"
+  },
+  {
+   "name": "A Feature Preset Master Exclusive ORB - Planetary Alignment Acidburn - BitStorm Intune With AdamFX,Shado",
+   "file": "cotc-a-feature-preset-master-exclusive-orb-planetary-alignment-acidburn-bitstorm-intune-with-ada.milk"
+  },
+  {
+   "name": "A Feature Preset Master Exclusive ORB - Planetary Alignment Acidburn - Eso - Demon Released by AdamFXIntrusionnn B",
+   "file": "cotc-a-feature-preset-master-exclusive-orb-planetary-alignment-acidburn-eso-demon-released-by-ad.milk"
+  },
+  {
+   "name": "A Feature Preset Master Exclusive ORB - Planetary Alignment Acidburn - Hexocollie, Flexi AdamFX,Martin  b",
+   "file": "cotc-a-feature-preset-master-exclusive-orb-planetary-alignment-acidburn-hexocollie-flexi-adamfx-.milk"
+  },
+  {
+   "name": "A HD ADAMFX Creation  !!FT  Martin + flexi +  Rovastar MDropFX Collaboration E Adam HD INFECTIONFX A",
+   "file": "cotc-a-hd-adamfx-creation-ft-martin-flexi-rovastar-mdropfx-collaboration-e-adam-hd-infectionfx-a.milk"
+  },
+  {
+   "name": "A HD ADAMFX Creation !!FT  Martin + flexi +  Rovastar MDropFX Collaboration E Adam HD INFECTIONFX",
+   "file": "cotc-a-hd-adamfx-creation-ft-martin-flexi-rovastar-mdropfx-collaboration-e-adam-hd-infectionfx.milk"
+  },
+  {
+   "name": "AdamFx 2 Aderrasi - Airhandler (Last Breath - Calm)Ilusional Discontent2",
+   "file": "cotc-adamfx-2-aderrasi-airhandler-last-breath-calm-ilusional-discontent2.milk"
+  },
+  {
+   "name": "Aderrasi - Airhandler (Last Breath - Angel Evolution) - mash0000 - your mints have arrived, sir",
+   "file": "cotc-aderrasi-airhandler-last-breath-angel-evolution-mash0000-your-mints-have-arrived-sir.milk"
+  },
+  {
+   "name": "Aderrasi - Graft (First Rate Heart)",
+   "file": "cotc-aderrasi-graft-first-rate-heart.milk"
+  },
+  {
+   "name": "Aderrasi - Potion of Spirits",
+   "file": "aderrasi-potion-of-spirits.milk"
+  },
+  {
+   "name": "Amandio C - Goldline (fireworks)",
+   "file": "cotc-amandio-c-goldline-fireworks.milk"
+  },
+  {
+   "name": "amandio c - IFS 01",
+   "file": "cotc-amandio-c-ifs-01.milk"
+  },
+  {
+   "name": "amandio c - iterative - squares 1",
+   "file": "cotc-amandio-c-iterative-squares-1.milk"
+  },
+  {
+   "name": "amandio c - iterative - squares 2",
+   "file": "cotc-amandio-c-iterative-squares-2.milk"
+  },
+  {
+   "name": "amandio c - iterative - squares 3",
+   "file": "cotc-amandio-c-iterative-squares-3.milk"
+  },
+  {
+   "name": "amandio c - iterative - squares 4",
+   "file": "cotc-amandio-c-iterative-squares-4.milk"
+  },
+  {
+   "name": "amandio c - moving ripple - intraphereonts pad urn",
+   "file": "cotc-amandio-c-moving-ripple-intraphereonts-pad-urn.milk"
+  },
+  {
+   "name": "amandio c - moving ripple - reproducing the end feeling of doing anything in the mind",
+   "file": "cotc-amandio-c-moving-ripple-reproducing-the-end-feeling-of-doing-anything-in-the-mind.milk"
+  },
+  {
+   "name": "amandio c - Orbitin' around 3",
+   "file": "cotc-amandio-c-orbitin-around-3.milk"
+  },
+  {
+   "name": "amandio c - pulse",
+   "file": "cotc-amandio-c-pulse.milk"
+  },
+  {
+   "name": "amandio c - salty bits - 5",
+   "file": "cotc-amandio-c-salty-bits-5.milk"
+  },
+  {
+   "name": "amandio c - secret garden 3",
+   "file": "cotc-amandio-c-secret-garden-3.milk"
+  },
+  {
+   "name": "amandio c - secret garden 4",
+   "file": "cotc-amandio-c-secret-garden-4.milk"
+  },
+  {
+   "name": "amandio c - secret garden 5",
+   "file": "cotc-amandio-c-secret-garden-5.milk"
+  },
+  {
+   "name": "amandio c - secret garden 6",
+   "file": "cotc-amandio-c-secret-garden-6.milk"
+  },
+  {
+   "name": "amandio c - secret garden 7",
+   "file": "cotc-amandio-c-secret-garden-7.milk"
+  },
+  {
+   "name": "amandio c - Sierpinsky's triangle",
+   "file": "cotc-amandio-c-sierpinsky-s-triangle.milk"
+  },
+  {
+   "name": "amandio c - typhoon season (inside)",
+   "file": "cotc-amandio-c-typhoon-season-inside.milk"
+  },
+  {
+   "name": "amandio c - typhoon season (inside) - eid (-sdi)",
+   "file": "cotc-amandio-c-typhoon-season-inside-eid-sdi.milk"
+  },
+  {
+   "name": "amandio c - water ripples - 2D",
+   "file": "cotc-amandio-c-water-ripples-2d.milk"
+  },
+  {
+   "name": "bdrv + al EoS - more waveforms 5 mx",
+   "file": "cotc-bdrv-al-eos-more-waveforms-5-mx.milk"
+  },
+  {
+   "name": "bdrv + al EoS - Pulsecubebdrv etAL  Rmxmix 25 - qabalistic space invading homo-nutrient mouth swish transmuting 9d symbiosis - fed",
+   "file": "cotc-bdrv-al-eos-pulsecubebdrv-etal-rmxmix-25-qabalistic-space-invading-homo-nutrient-mouth-swis.milk"
+  },
+  {
+   "name": "bdrv + al Rovastar - Explosive Minds Bug Mix wait a moment  rmx",
+   "file": "cotc-bdrv-al-rovastar-explosive-minds-bug-mix-wait-a-moment-rmx.milk"
+  },
+  {
+   "name": "bdrv - monster wave [flexis color bleeding ivories]",
+   "file": "cotc-bdrv-monster-wave-flexis-color-bleeding-ivories.milk"
+  },
+  {
+   "name": "Bdrv Aderrasi - Accelerator (Orbital Migraine) BDRV et  AL  rmx8 - sorry to hear you're not liking the f",
+   "file": "cotc-bdrv-aderrasi-accelerator-orbital-migraine-bdrv-et-al-rmx8-sorry-to-hear-you-re-not-liking-.milk"
+  },
+  {
+   "name": "Bdrv Aderrasi - Armada (Battleship) bdrv etAL",
+   "file": "cotc-bdrv-aderrasi-armada-battleship-bdrv-etal.milk"
+  },
+  {
+   "name": "Bdrv Aderrasi - Divine Finery (Vishnu's Tophat) bdrv etAL3",
+   "file": "cotc-bdrv-aderrasi-divine-finery-vishnu-s-tophat-bdrv-etal3.milk"
+  },
+  {
+   "name": "Bdrv Aderrasi - Inhuman Emotion bw5",
+   "file": "cotc-bdrv-aderrasi-inhuman-emotion-bw5.milk"
+  },
+  {
+   "name": "Bdrv Aderrasi - Negative Sun (Haze Star)BDRV et  AL  rmxmix4",
+   "file": "cotc-bdrv-aderrasi-negative-sun-haze-star-bdrv-et-al-rmxmix4.milk"
+  },
+  {
+   "name": "Bdrv Aderrasi - True Subject Star (Pure Medium) bdrv etAL",
+   "file": "cotc-bdrv-aderrasi-true-subject-star-pure-medium-bdrv-etal.milk"
+  },
+  {
+   "name": "bdrv etAL Aderrasi - Accelerator (contractor Core) rmx",
+   "file": "cotc-bdrv-etal-aderrasi-accelerator-contractor-core-rmx.milk"
+  },
+  {
+   "name": "bdrv etAL Nighthawk - dark Crystal",
+   "file": "cotc-bdrv-etal-nighthawk-dark-crystal.milk"
+  },
+  {
+   "name": "BEST OF ADAMFX 2 Flexi + Geiss - Bipolar vs reaction diffusion + Aderassi Phat Zylot4",
+   "file": "cotc-best-of-adamfx-2-flexi-geiss-bipolar-vs-reaction-diffusion-aderassi-phat-zylot4-isosceles-e.milk"
+  },
+  {
+   "name": "BEST OF ADAMFX 2 Flexi + Geiss - Bipolar vs reaction diffusion + Aderassi Phat Zylot6",
+   "file": "cotc-best-of-adamfx-2-flexi-geiss-bipolar-vs-reaction-diffusion-aderassi-phat-zylot6.milk"
+  },
+  {
+   "name": "BEST OF ADAMFX 2 Flexi + Geiss - Bipolar vs reaction diffusion + Another Flexi + Fishbrain  + Phat Zylot 8",
+   "file": "cotc-best-of-adamfx-2-flexi-geiss-bipolar-vs-reaction-diffusion-another-flexi-fishbrain-phat-zyl.milk"
+  },
+  {
+   "name": "BEST OF ADAMFX 2 Flexi + Geiss - Bipolar vs reaction diffusion + Another Flexi + Fishbrain  + Swellin12",
+   "file": "cotc-best-of-adamfx-2-flexi-geiss-bipolar-vs-reaction-diffusion-another-flexi-fishbrain-swellin1.milk"
+  },
+  {
+   "name": "beta106i - Airhandler (Last Breath - Clam Handler)",
+   "file": "cotc-beta106i-airhandler-last-breath-clam-handler.milk"
+  },
+  {
+   "name": "beta106i - Airhandler (Last Breath - Clam)",
+   "file": "cotc-beta106i-airhandler-last-breath-clam.milk"
+  },
+  {
+   "name": "beta106i - Airhandler (Last Breath - Crab Hand)",
+   "file": "cotc-beta106i-airhandler-last-breath-crab-hand.milk"
+  },
+  {
+   "name": "beta106i - Airhandler (Radial Dreamers - Nightmare)",
+   "file": "cotc-beta106i-airhandler-radial-dreamers-nightmare.milk"
+  },
+  {
+   "name": "beta106i - Airhandler (Radial Dreamers)",
+   "file": "cotc-beta106i-airhandler-radial-dreamers.milk"
+  },
+  {
+   "name": "beta106i - Antidote (Crying Pan)",
+   "file": "cotc-beta106i-antidote-crying-pan.milk"
+  },
+  {
+   "name": "beta106i - Arise! (Padded)",
+   "file": "cotc-beta106i-arise-padded.milk"
+  },
+  {
+   "name": "beta106i - Brilliance (Space-Time Breaking) - mash0000 - it's 2009 and you haven't replaced your analog tv with digital",
+   "file": "cotc-beta106i-brilliance-space-time-breaking-mash0000-it-s-2009-and-you-haven-t-replaced-your-an.milk"
+  },
+  {
+   "name": "beta106i - Burning Form (Seething Mass) - mash0000 - fire paint easter egg internals",
+   "file": "cotc-beta106i-burning-form-seething-mass-mash0000-fire-paint-easter-egg-internals-isosceles-edit.milk"
+  },
+  {
+   "name": "beta106i - Jupiter (Divine Lances)",
+   "file": "cotc-beta106i-jupiter-divine-lances.milk"
+  },
+  {
+   "name": "beta106i - Old Myths and Fairytales",
+   "file": "cotc-beta106i-old-myths-and-fairytales.milk"
+  },
+  {
+   "name": "beta106i - Potion of Smoke",
+   "file": "cotc-beta106i-potion-of-smoke.milk"
+  },
+  {
+   "name": "beta106i - Songflower (Ice Flower)",
+   "file": "cotc-beta106i-songflower-ice-flower.milk"
+  },
+  {
+   "name": "bleeding like a horsey",
+   "file": "cotc-bleeding-like-a-horsey.milk"
+  },
+  {
+   "name": "bleeding like a horsey roams i just got through watching planet bboy and boy do i feel embarrassed for myself and all the world",
+   "file": "cotc-bleeding-like-a-horsey-roams-i-just-got-through-watching-planet-bboy-and-boy-do-i-feel-emba.milk"
+  },
+  {
+   "name": "bmelgren - Liqurido2",
+   "file": "cotc-bmelgren-liqurido2.milk"
+  },
+  {
+   "name": "Bmelgren - Shimmer N Shine",
+   "file": "cotc-bmelgren-shimmer-n-shine.milk"
+  },
+  {
+   "name": "Bmelgren - Tonic",
+   "file": "cotc-bmelgren-tonic.milk"
+  },
+  {
+   "name": "Bmelgren&krash-rainbo(unknowablemix1)",
+   "file": "cotc-bmelgren-krash-rainbo-unknowablemix1.milk"
+  },
+  {
+   "name": "Bmelgren&Rovastar-Jester'sAwakening(R",
+   "file": "cotc-bmelgren-rovastar-jester-sawakening-r.milk"
+  },
+  {
+   "name": "Bmelgren&unchained-a(spinningrainmix)",
+   "file": "cotc-bmelgren-unchained-a-spinningrainmix.milk"
+  },
+  {
+   "name": "Bmelgren&unchained-amb(mythicrainmix)",
+   "file": "cotc-bmelgren-unchained-amb-mythicrainmix.milk"
+  },
+  {
+   "name": "Bmelgren-morpherous3",
+   "file": "cotc-bmelgren-morpherous3.milk"
+  },
+  {
+   "name": "Border-magic",
+   "file": "cotc-border-magic.milk"
+  },
+  {
+   "name": "Brownian Bass",
+   "file": "cotc-brownian-bass.milk"
+  },
+  {
+   "name": "By Adam FX 2 shifter + geiss - neon pulse (glow mix) + Rovastar",
+   "file": "cotc-by-adam-fx-2-shifter-geiss-neon-pulse-glow-mix-rovastar.milk"
+  },
+  {
+   "name": "By Adam FX 2 shifter + geiss - neon pulse (glow mix) + Rovastar + Orb  + Mstress",
+   "file": "cotc-by-adam-fx-2-shifter-geiss-neon-pulse-glow-mix-rovastar-orb-mstress.milk"
+  },
+  {
+   "name": "By Adam FX 2 shifter + geiss - neon pulse (glow mix) + Rovastar + Orb  + Mstress - mash0000 - prismatic spectral haze filter",
+   "file": "cotc-by-adam-fx-2-shifter-geiss-neon-pulse-glow-mix-rovastar-orb-mstress-mash0000-prismatic-spec.milk"
+  },
+  {
+   "name": "camel llama",
+   "file": "cotc-camel-llama.milk"
+  },
+  {
+   "name": "CantStop ADAMFX 2 Flexi + Geiss + Fishbrain  + Swelling Spiral + Work With Lines + Deamon Lord + EOS + HEX 2",
+   "file": "cotc-cantstop-adamfx-2-flexi-geiss-fishbrain-swelling-spiral-work-with-lines-deamon-lord-eos-hex.milk"
+  },
+  {
+   "name": "cellular growth",
+   "file": "cotc-cellular-growth.milk"
+  },
+  {
+   "name": "Compelling Vision",
+   "file": "cotc-compelling-vision.milk"
+  },
+  {
+   "name": "Cope + flexi - julia set (strange days)bdrv2",
+   "file": "cotc-cope-flexi-julia-set-strange-days-bdrv2.milk"
+  },
+  {
+   "name": "cope + flexi - strange attractor (jewellery tile mix) spher",
+   "file": "cotc-cope-flexi-strange-attractor-jewellery-tile-mix-spher.milk"
+  },
+  {
+   "name": "custom1",
+   "file": "cotc-custom1.milk"
+  },
+  {
+   "name": "Dark One - Clouds",
+   "file": "cotc-dark-one-clouds.milk"
+  },
+  {
+   "name": "Dark One - Happy Sad Daisy",
+   "file": "cotc-dark-one-happy-sad-daisy.milk"
+  },
+  {
+   "name": "Dbleja - Horizontology (Blue Mix)",
+   "file": "cotc-dbleja-horizontology-blue-mix.milk"
+  },
+  {
+   "name": "Dbleja - Horizontology (Red Mix)",
+   "file": "cotc-dbleja-horizontology-red-mix.milk"
+  },
+  {
+   "name": "Dbleja - Horizontology (White Mix)",
+   "file": "cotc-dbleja-horizontology-white-mix.milk"
+  },
+  {
+   "name": "Dbleja - Hovering Over Mars",
+   "file": "dbleja-hovering-over-mars.milk"
+  },
+  {
+   "name": "Dbleja - Hovering Over Pluto",
+   "file": "dbleja-hovering-over-pluto.milk"
+  },
+  {
+   "name": "Dbleja - Inside The Tree (Blue Mix)",
+   "file": "dbleja-inside-the-tree-blue-mix.milk"
+  },
+  {
+   "name": "drugsincombat - reactive molecule v-05a",
+   "file": "cotc-drugsincombat-reactive-molecule-v-05a.milk"
+  },
+  {
+   "name": "Ed - Nameless",
+   "file": "cotc-ed-nameless.milk"
+  },
+  {
+   "name": "Eo.S. + Phat - CAT Scan (Nirvana)",
+   "file": "eos-phat-cat-scan-nirvana.milk"
+  },
+  {
+   "name": "Eo.S. + Phat - Dark Heart",
+   "file": "eos-phat-dark-heart.milk"
+  },
+  {
+   "name": "Eo.S. + Phat - Linear Clouds v2",
+   "file": "eos-phat-linear-clouds-v2.milk"
+  },
+  {
+   "name": "Eo.S. + Phat - Magnetosphere 13 Pulsar",
+   "file": "eos-phat-magnetosphere-13-pulsar.milk"
+  },
+  {
+   "name": "Eo.S. + Phat - Vacuum Deification",
+   "file": "eos-phat-vacuum-deification.milk"
+  },
+  {
+   "name": "Eo.S. - Apocalypse",
+   "file": "eos-apocalypse.milk"
+  },
+  {
+   "name": "Eo.S. - Dark Side of the Moon (Clean Mix)",
+   "file": "eos-dark-side-of-the-moon-clean-mix.milk"
+  },
+  {
+   "name": "Eo.S. - Ether",
+   "file": "eos-ether.milk"
+  },
+  {
+   "name": "Eo.S. - Ether Possession (Phat Edit v3)",
+   "file": "eos-ether-posession-phat-edit-v3.milk"
+  },
+  {
+   "name": "Eo.S. - Heater Core C",
+   "file": "eos-heater-core-c.milk"
+  },
+  {
+   "name": "Eo.S. - Matrix Cube C",
+   "file": "eos-matrix-cube-c.milk"
+  },
+  {
+   "name": "Eo.S. - Quasar",
+   "file": "eos-quasar.milk"
+  },
+  {
+   "name": "Eo.S. - Starburst 05 Phasing",
+   "file": "eos-starburst-05-phasing.milk"
+  },
+  {
+   "name": "EoS + Phat - recursion frustum 02_Ananda_Flash_Remix zion 6 orange hold",
+   "file": "cotc-eos-phat-recursion-frustum-02-ananda-flash-remix-zion-6-orange-hold.milk"
+  },
+  {
+   "name": "EoS + phat - trinary 02 - afterlife",
+   "file": "cotc-eos-phat-trinary-02-afterlife.milk"
+  },
+  {
+   "name": "EoS - angels of decay",
+   "file": "cotc-eos-angels-of-decay.milk"
+  },
+  {
+   "name": "EoS - angels of decay 01 soul",
+   "file": "cotc-eos-angels-of-decay-01-soul.milk"
+  },
+  {
+   "name": "EoS - angels of decay 02 + Phat - soulmate",
+   "file": "cotc-eos-angels-of-decay-02-phat-soulmate.milk"
+  },
+  {
+   "name": "EoS - angleform 2_Phat_Decay_Edit_v2Throw_water_v2",
+   "file": "cotc-eos-angleform-2-phat-decay-edit-v2throw-water-v2.milk"
+  },
+  {
+   "name": "EoS - angleform 4mirror",
+   "file": "cotc-eos-angleform-4mirror.milk"
+  },
+  {
+   "name": "EoS - Apocalypse B",
+   "file": "cotc-eos-apocalypse-b.milk"
+  },
+  {
+   "name": "EoS - Apocalypse C",
+   "file": "cotc-eos-apocalypse-c.milk"
+  },
+  {
+   "name": "EoS - Apocalypse G",
+   "file": "cotc-eos-apocalypse-g.milk"
+  },
+  {
+   "name": "EoS - cubetrace particlefly_Phat_Solarized_Mix",
+   "file": "cotc-eos-cubetrace-particlefly-phat-solarized-mix.milk"
+  },
+  {
+   "name": "EoS - glowsticks 02_Phat_edit",
+   "file": "cotc-eos-glowsticks-02-phat-edit.milk"
+  },
+  {
+   "name": "EoS - glowsticks v2 03 music shifter edit b (Stahl's Reactive RMX + flexi's reflections + phat's reflecto)",
+   "file": "cotc-eos-glowsticks-v2-03-music-shifter-edit-b-stahl-s-reactive-rmx-flexi-s-reflections-phat-s-r.milk"
+  },
+  {
+   "name": "EoS - glowsticks v2 03 music shifter edit b (Stahl's Reactive RMX V2) (border mix)",
+   "file": "cotc-eos-glowsticks-v2-03-music-shifter-edit-b-stahl-s-reactive-rmx-v2-border-mix.milk"
+  },
+  {
+   "name": "EoS - glowsticks v2 03 music shifter edit b (Stahl's Reactive RMX V2e - feat martin, flexi + phat)",
+   "file": "cotc-eos-glowsticks-v2-03-music-shifter-edit-b-stahl-s-reactive-rmx-v2e-feat-martin-flexi-phat.milk"
+  },
+  {
+   "name": "EoS - glowsticks v2 04 music minimal - ghosts",
+   "file": "cotc-eos-glowsticks-v2-04-music-minimal-ghosts.milk"
+  },
+  {
+   "name": "EoS - glowsticks v2 04 music minimal - ghosts gaseous",
+   "file": "cotc-eos-glowsticks-v2-04-music-minimal-ghosts-gaseous.milk"
+  },
+  {
+   "name": "EoS - glowsticks v2 04 music minimal - ghosts gaseous 2",
+   "file": "cotc-eos-glowsticks-v2-04-music-minimal-ghosts-gaseous-2.milk"
+  },
+  {
+   "name": "EoS - glowsticks v2 04 music minimal - swim",
+   "file": "cotc-eos-glowsticks-v2-04-music-minimal-swim.milk"
+  },
+  {
+   "name": "EoS - glowsticks v2 04 music minimal - swim color",
+   "file": "cotc-eos-glowsticks-v2-04-music-minimal-swim-color.milk"
+  },
+  {
+   "name": "EoS - glowsticks v2 04 music minimal oscilloscope vomit mix keylontic",
+   "file": "cotc-eos-glowsticks-v2-04-music-minimal-oscilloscope-vomit-mix-keylontic.milk"
+  },
+  {
+   "name": "EoS - glowsticks v2 05 and proton lights (+Krash's beat code) _Phat_remix099",
+   "file": "cotc-eos-glowsticks-v2-05-and-proton-lights-krash-s-beat-code-phat-remix099.milk"
+  },
+  {
+   "name": "EoS - linefield more demon",
+   "file": "cotc-eos-linefield-more-demon.milk"
+  },
+  {
+   "name": "EoS - magnetosphere 03",
+   "file": "cotc-eos-magnetosphere-03.milk"
+  },
+  {
+   "name": "EoS - magnetosphere 04",
+   "file": "cotc-eos-magnetosphere-04.milk"
+  },
+  {
+   "name": "EoS - magnetosphere 05",
+   "file": "cotc-eos-magnetosphere-05.milk"
+  },
+  {
+   "name": "EoS - magnetosphere 06 - birthegg",
+   "file": "cotc-eos-magnetosphere-06-birthegg.milk"
+  },
+  {
+   "name": "EoS - magnetosphere 08 - quantum",
+   "file": "cotc-eos-magnetosphere-08-quantum.milk"
+  },
+  {
+   "name": "EoS - magnetosphere 11 - polarsphere-warp",
+   "file": "cotc-eos-magnetosphere-11-polarsphere-warp.milk"
+  },
+  {
+   "name": "EoS - more waveforms",
+   "file": "cotc-eos-more-waveforms.milk"
+  },
+  {
+   "name": "EoS - more waveforms 7",
+   "file": "cotc-eos-more-waveforms-7.milk"
+  },
+  {
+   "name": "EoS - more waveforms 7_phat_edit",
+   "file": "cotc-eos-more-waveforms-7-phat-edit.milk"
+  },
+  {
+   "name": "EoS - more waveforms 8",
+   "file": "cotc-eos-more-waveforms-8.milk"
+  },
+  {
+   "name": "EoS - multisphere 01 B_Phat_Ra_mix nexus",
+   "file": "cotc-eos-multisphere-01-b-phat-ra-mix-nexus.milk"
+  },
+  {
+   "name": "EoS - multisphere 01 B_Phat_Ra_mix nexus roams falling through 9 time",
+   "file": "cotc-eos-multisphere-01-b-phat-ra-mix-nexus-roams-falling-through-9-time.milk"
+  },
+  {
+   "name": "EoS - particle daemon (forge) - mash0000 - the itchy and scratchy show meets the adam's family",
+   "file": "cotc-eos-particle-daemon-forge-mash0000-the-itchy-and-scratchy-show-meets-the-adam-s-family.milk"
+  },
+  {
+   "name": "EoS - particle storm B",
+   "file": "cotc-eos-particle-storm-b.milk"
+  },
+  {
+   "name": "EoS - particle storm C",
+   "file": "cotc-eos-particle-storm-c.milk"
+  },
+  {
+   "name": "EoS - pointfield 02 complex",
+   "file": "cotc-eos-pointfield-02-complex.milk"
+  },
+  {
+   "name": "EoS - pointfield 07 insek - mash0000 - shiny-bladed homicide machine at dusk",
+   "file": "cotc-eos-pointfield-07-insek-mash0000-shiny-bladed-homicide-machine-at-dusk.milk"
+  },
+  {
+   "name": "EoS - pointfield 08 insek nebula",
+   "file": "cotc-eos-pointfield-08-insek-nebula.milk"
+  },
+  {
+   "name": "EoS - pointfield 09 the gases beyond 85b",
+   "file": "cotc-eos-pointfield-09-the-gases-beyond-85b.milk"
+  },
+  {
+   "name": "EoS - pointfield 09 the gases beyond 85b 3d",
+   "file": "cotc-eos-pointfield-09-the-gases-beyond-85b-3d.milk"
+  },
+  {
+   "name": "EoS - pointfield 09 the gases beyond 85b 3d_v2",
+   "file": "cotc-eos-pointfield-09-the-gases-beyond-85b-3d-v2.milk"
+  },
+  {
+   "name": "EoS - rename 2b",
+   "file": "cotc-eos-rename-2b.milk"
+  },
+  {
+   "name": "EoS - subtraction fade",
+   "file": "cotc-eos-subtraction-fade.milk"
+  },
+  {
+   "name": "EoS - waveform 01",
+   "file": "cotc-eos-waveform-01.milk"
+  },
+  {
+   "name": "EoS 3d",
+   "file": "cotc-eos-3d.milk"
+  },
+  {
+   "name": "EoS and PieturP - Starfield-with-huge-stars",
+   "file": "cotc-eos-and-pieturp-starfield-with-huge-stars.milk"
+  },
+  {
+   "name": "EoS planetfunk-07 - tracers B(Syst3mFailur - bluespin remix)",
+   "file": "cotc-eos-planetfunk-07-tracers-b-syst3mfailur-bluespin-remix.milk"
+  },
+  {
+   "name": "EoS planetfunk-10 - tracers E_phat_edit",
+   "file": "cotc-eos-planetfunk-10-tracers-e-phat-edit.milk"
+  },
+  {
+   "name": "EoS+Phat - I_v2 gradients",
+   "file": "cotc-eos-phat-i-v2-gradients.milk"
+  },
+  {
+   "name": "EoS+Phat - I_v2 gradients rot",
+   "file": "cotc-eos-phat-i-v2-gradients-rot.milk"
+  },
+  {
+   "name": "EoS+Phat - linear clouds_solarized_points_of_light",
+   "file": "cotc-eos-phat-linear-clouds-solarized-points-of-light.milk"
+  },
+  {
+   "name": "EoS+Phat - linear clouds_solarized_points_of_light_v2",
+   "file": "cotc-eos-phat-linear-clouds-solarized-points-of-light-v2.milk"
+  },
+  {
+   "name": "EoS+Phat - the lights at night",
+   "file": "cotc-eos-phat-the-lights-at-night.milk"
+  },
+  {
+   "name": "EoS+Phat - the lights at night_spikes",
+   "file": "cotc-eos-phat-the-lights-at-night-spikes.milk"
+  },
+  {
+   "name": "EoS+Phat Fractical_dancer - light in the distance",
+   "file": "cotc-eos-phat-fractical-dancer-light-in-the-distance.milk"
+  },
+  {
+   "name": "EoS_Phat craZy",
+   "file": "cotc-eos-phat-crazy.milk"
+  },
+  {
+   "name": "EoS_Phat technicolor E breather B",
+   "file": "cotc-eos-phat-technicolor-e-breather-b.milk"
+  },
+  {
+   "name": "EoS_Phat technicolor F breather C",
+   "file": "cotc-eos-phat-technicolor-f-breather-c.milk"
+  },
+  {
+   "name": "EoS_Phat technicolor F breather D",
+   "file": "cotc-eos-phat-technicolor-f-breather-d.milk"
+  },
+  {
+   "name": "EoS_Phat technicolor F breather E",
+   "file": "cotc-eos-phat-technicolor-f-breather-e.milk"
+  },
+  {
+   "name": "EoS_Phat_3d tracers",
+   "file": "cotc-eos-phat-3d-tracers.milk"
+  },
+  {
+   "name": "EVET + Esotic & Krash - Rolly Poly",
+   "file": "cotc-evet-esotic-krash-rolly-poly.milk"
+  },
+  {
+   "name": "EVET - Ball Lightning 1",
+   "file": "cotc-evet-ball-lightning-1-isosceles-edit1.milk"
+  },
+  {
+   "name": "EVET - Ball Lightning 1",
+   "file": "cotc-evet-ball-lightning-1-isosceles-edit2.milk"
+  },
+  {
+   "name": "EVET - Ball Lightning 1",
+   "file": "cotc-evet-ball-lightning-1.milk"
+  },
+  {
+   "name": "EVET - Desmond Axis 2",
+   "file": "cotc-evet-desmond-axis-2.milk"
+  },
+  {
+   "name": "EVET - Dreamy Days",
+   "file": "cotc-evet-dreamy-days.milk"
+  },
+  {
+   "name": "EVET - fiShbRaiN - betelguese (hyperdrive remix)",
+   "file": "cotc-evet-fishbrain-betelguese-hyperdrive-remix.milk"
+  },
+  {
+   "name": "EVET - flexi + geiss - tokamak fractal 2",
+   "file": "cotc-evet-flexi-geiss-tokamak-fractal-2.milk"
+  },
+  {
+   "name": "EVET - Jewelsmoke",
+   "file": "cotc-evet-jewelsmoke.milk"
+  },
+  {
+   "name": "EVET - Lovegates",
+   "file": "cotc-evet-lovegates.milk"
+  },
+  {
+   "name": "EVET - Mindmelt Responsive mix",
+   "file": "cotc-evet-mindmelt-responsive-mix.milk"
+  },
+  {
+   "name": "EVET - Proteus Core Element 5",
+   "file": "evet-proteus-core-element-5.milk"
+  },
+  {
+   "name": "EVET - Responsive Acid Iris",
+   "file": "evet-responsive-acid-iris.milk"
+  },
+  {
+   "name": "EVET - Superstrings 2",
+   "file": "cotc-evet-superstrings-2.milk"
+  },
+  {
+   "name": "EVET - Waterrgate",
+   "file": "cotc-evet-waterrgate.milk"
+  },
+  {
+   "name": "EvilJim - #11 Ice Drops",
+   "file": "cotc-eviljim-11-ice-drops.milk"
+  },
+  {
+   "name": "EvilJim - Ice Drops",
+   "file": "cotc-eviljim-ice-drops.milk"
+  },
+  {
+   "name": "extreme paranoia and fear unleash in spontaneous suicide flails - slapping the elite",
+   "file": "cotc-extreme-paranoia-and-fear-unleash-in-spontaneous-suicide-flails-slapping-the-elite.milk"
+  },
+  {
+   "name": "extreme paranoia and fear unleash in spontaneous suicide flails - slapping the elite roam3",
+   "file": "cotc-extreme-paranoia-and-fear-unleash-in-spontaneous-suicide-flails-slapping-the-elite-roam3.milk"
+  },
+  {
+   "name": "fed - DSC-011 LSD Edit 4",
+   "file": "cotc-fed-dsc-011-lsd-edit-4.milk"
+  },
+  {
+   "name": "fed's spectro 2",
+   "file": "cotc-fed-s-spectro-2.milk"
+  },
+  {
+   "name": "fiShbRaiN + Flexi - stitchcraft n",
+   "file": "cotc-fishbrain-flexi-stitchcraft-n.milk"
+  },
+  {
+   "name": "fiShbRaiN + Flexi - witchcraft unleashed [00 the template]",
+   "file": "cotc-fishbrain-flexi-witchcraft-unleashed-00-the-template.milk"
+  },
+  {
+   "name": "fiShbRaiN + Flexi - witchcraft unleashed [01 stepping into it]",
+   "file": "cotc-fishbrain-flexi-witchcraft-unleashed-01-stepping-into-it.milk"
+  },
+  {
+   "name": "fiShbRaiN + geiss - witchcraft (Glow Mix)",
+   "file": "cotc-fishbrain-geiss-witchcraft-glow-mix.milk"
+  },
+  {
+   "name": "fiShbRaiN + geiss - witchcraft (Grow Mix)2 a a",
+   "file": "cotc-fishbrain-geiss-witchcraft-grow-mix-2-a-a.milk"
+  },
+  {
+   "name": "fiShbRaiN - betelguese",
+   "file": "cotc-fishbrain-betelguese.milk"
+  },
+  {
+   "name": "fiShbRaiN - betelguese (hyperdrive remix)",
+   "file": "cotc-fishbrain-betelguese-hyperdrive-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - betelguese3",
+   "file": "cotc-fishbrain-betelguese3.milk"
+  },
+  {
+   "name": "fiShbRaiN - betelguese3 aa",
+   "file": "cotc-fishbrain-betelguese3-aa.milk"
+  },
+  {
+   "name": "fiShbRaiN - blueprint",
+   "file": "cotc-fishbrain-blueprint.milk"
+  },
+  {
+   "name": "fiShbRaiN - david bowie cpe",
+   "file": "cotc-fishbrain-david-bowie-cpe.milk"
+  },
+  {
+   "name": "fiShbRaiN - evolution (3d)_phat_edit_v2",
+   "file": "cotc-fishbrain-evolution-3d-phat-edit-v2.milk"
+  },
+  {
+   "name": "fiShbRaiN - gandalf does it best (pipeweed remix v2)_phat_rose_mix",
+   "file": "cotc-fishbrain-gandalf-does-it-best-pipeweed-remix-v2-phat-rose-mix.milk"
+  },
+  {
+   "name": "fiShbRaiN - quark matrix",
+   "file": "cotc-fishbrain-quark-matrix.milk"
+  },
+  {
+   "name": "fiShbRaiN - submarine",
+   "file": "cotc-fishbrain-submarine.milk"
+  },
+  {
+   "name": "fiShbRaiN - submarine - exp ame med",
+   "file": "cotc-fishbrain-submarine-exp-ame-med.milk"
+  },
+  {
+   "name": "fiShbRaiN - swarming glory",
+   "file": "cotc-fishbrain-swarming-glory.milk"
+  },
+  {
+   "name": "fiShbRaiN - swarming glory (angry remix)",
+   "file": "cotc-fishbrain-swarming-glory-angry-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - swarming glory (geomancy remix)",
+   "file": "cotc-fishbrain-swarming-glory-geomancy-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - swarming glory (spiral remix)",
+   "file": "cotc-fishbrain-swarming-glory-spiral-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - swarming glory suksma shapes",
+   "file": "cotc-fishbrain-swarming-glory-suksma-shapes.milk"
+  },
+  {
+   "name": "fiShbRaiN - when coathangers dream_phat_edit",
+   "file": "cotc-fishbrain-when-coathangers-dream-phat-edit.milk"
+  },
+  {
+   "name": "fiShbRaiN - white scream firefly",
+   "file": "cotc-fishbrain-white-scream-firefly.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft",
+   "file": "cotc-fishbrain-witchcraft.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (alcoholic remix)",
+   "file": "cotc-fishbrain-witchcraft-alcoholic-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (DMT remix)",
+   "file": "cotc-fishbrain-witchcraft-dmt-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (metropolis remix)",
+   "file": "cotc-fishbrain-witchcraft-metropolis-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (metropolish remix)",
+   "file": "cotc-fishbrain-witchcraft-metropolish-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (metropolish remix) - motor up, pre air filter cyclone, argon, tweecer",
+   "file": "cotc-fishbrain-witchcraft-metropolish-remix-motor-up-pre-air-filter-cyclone-argon-tweecer.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (metropolish remix) - test",
+   "file": "cotc-fishbrain-witchcraft-metropolish-remix-test.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (necromancer remix)",
+   "file": "cotc-fishbrain-witchcraft-necromancer-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (necromancer remix) - busy",
+   "file": "cotc-fishbrain-witchcraft-necromancer-remix-busy.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (necromancer remix)_phat_edit",
+   "file": "cotc-fishbrain-witchcraft-necromancer-remix-phat-edit.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (necromancer remix)_phat_edit_v2",
+   "file": "cotc-fishbrain-witchcraft-necromancer-remix-phat-edit-v2.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (necromancer remix)_phat_edit_v3",
+   "file": "cotc-fishbrain-witchcraft-necromancer-remix-phat-edit-v3.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (neuromancer remix)",
+   "file": "cotc-fishbrain-witchcraft-neuromancer-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (ritual dance remix)",
+   "file": "cotc-fishbrain-witchcraft-ritual-dance-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN - witchcraft (sorcery remix)",
+   "file": "cotc-fishbrain-witchcraft-sorcery-remix.milk"
+  },
+  {
+   "name": "fiShbRaiN, flexi + martin - grafitti tagging witchcraft must be overrated - demonlord shaders - lampshade hubrys",
+   "file": "cotc-fishbrain-flexi-martin-grafitti-tagging-witchcraft-must-be-overrated-demonlord-shaders-lamp.milk"
+  },
+  {
+   "name": "fleekus flokus - violent and insane homicidal air molecules - beat code experiment2 gss",
+   "file": "cotc-fleekus-flokus-violent-and-insane-homicidal-air-molecules-beat-code-experiment2-gss.milk"
+  },
+  {
+   "name": "flexi +  suksma + goody + fed + other artists - blarfff (throwing up cubes)",
+   "file": "cotc-flexi-suksma-goody-fed-other-artists-blarfff-throwing-up-cubes.milk"
+  },
+  {
+   "name": "flexi + bdrv - ultramix#05 [alien complex mix] [not roaring at all]",
+   "file": "cotc-flexi-bdrv-ultramix-05-alien-complex-mix-not-roaring-at-all.milk"
+  },
+  {
+   "name": "flexi + fishbrain + geiss + unchained + others - Plaidcraft",
+   "file": "cotc-flexi-fishbrain-geiss-unchained-others-plaidcraft.milk"
+  },
+  {
+   "name": "flexi + geiss - bipolar vs reaction diffusion [mirror scoped] (+phat's reflecto)",
+   "file": "cotc-flexi-geiss-bipolar-vs-reaction-diffusion-mirror-scoped-phat-s-reflecto.milk"
+  },
+  {
+   "name": "flexi + stahlregen - jewelry tiles",
+   "file": "cotc-flexi-stahlregen-jewelry-tiles.milk"
+  },
+  {
+   "name": "Flexi - disruptor [wolfram's rule 110 satanic teleprompter 05]",
+   "file": "cotc-flexi-disruptor-wolfram-s-rule-110-satanic-teleprompter-05.milk"
+  },
+  {
+   "name": "Flexi - disruptor [wolfram's rule 110 so call the police;]",
+   "file": "cotc-flexi-disruptor-wolfram-s-rule-110-so-call-the-police.milk"
+  },
+  {
+   "name": "Flexi - disruptor [wolfram's rule 90 satanic teleprompter 01]",
+   "file": "cotc-flexi-disruptor-wolfram-s-rule-90-satanic-teleprompter-01.milk"
+  },
+  {
+   "name": "Flexi - disruptor [wolfram's rule 90 satanic teleprompter 02]",
+   "file": "cotc-flexi-disruptor-wolfram-s-rule-90-satanic-teleprompter-02.milk"
+  },
+  {
+   "name": "Flexi - disruptor [wolfram's rule 90 satanic teleprompter 03]",
+   "file": "cotc-flexi-disruptor-wolfram-s-rule-90-satanic-teleprompter-03.milk"
+  },
+  {
+   "name": "Flexi - disruptor [wolfram's rule 90 satanic teleprompter 04]",
+   "file": "cotc-flexi-disruptor-wolfram-s-rule-90-satanic-teleprompter-04.milk"
+  },
+  {
+   "name": "Flexi - disruptor [wolfram's rule 90 satanic teleprompter 05]",
+   "file": "cotc-flexi-disruptor-wolfram-s-rule-90-satanic-teleprompter-05.milk"
+  },
+  {
+   "name": "Flexi - disruptor [wolfram's rule 90 satanic teleprompter ON]",
+   "file": "cotc-flexi-disruptor-wolfram-s-rule-90-satanic-teleprompter-on.milk"
+  },
+  {
+   "name": "Flexi - disruptor [wolfram's rule 90 satanic teleprompter]",
+   "file": "cotc-flexi-disruptor-wolfram-s-rule-90-satanic-teleprompter.milk"
+  },
+  {
+   "name": "Flexi - disruptor [wolfram's rule 90]",
+   "file": "cotc-flexi-disruptor-wolfram-s-rule-90.milk"
+  },
+  {
+   "name": "Flexi - heartbleeding emocore will get the rest of you",
+   "file": "cotc-flexi-heartbleeding-emocore-will-get-the-rest-of-you.milk"
+  },
+  {
+   "name": "flexi - identity-killing petting - colon gonad type8",
+   "file": "cotc-flexi-identity-killing-petting-colon-gonad-type8.milk"
+  },
+  {
+   "name": "flexi - identity-killing petting - colon gonad type9",
+   "file": "cotc-flexi-identity-killing-petting-colon-gonad-type9.milk"
+  },
+  {
+   "name": "Flexi - leaving colors - crazy cogitations centrifuge [collapsing cosmos creation] oh thats still harmless",
+   "file": "cotc-flexi-leaving-colors-crazy-cogitations-centrifuge-collapsing-cosmos-creation-oh-thats-still.milk"
+  },
+  {
+   "name": "Flexi - space voyage [organic aftermath 1]",
+   "file": "cotc-flexi-space-voyage-organic-aftermath-1.milk"
+  },
+  {
+   "name": "Flexi - wolfram's rule 110 [rise of the log attack]",
+   "file": "cotc-flexi-wolfram-s-rule-110-rise-of-the-log-attack.milk"
+  },
+  {
+   "name": "Flexi - wolfram's rule 90 [rise of the log attack]",
+   "file": "cotc-flexi-wolfram-s-rule-90-rise-of-the-log-attack.milk"
+  },
+  {
+   "name": "Fvese-lips",
+   "file": "cotc-fvese-lips-isosceles-edit.milk"
+  },
+  {
+   "name": "Fvese-mvfun4",
+   "file": "cotc-fvese-mvfun4.milk"
+  },
+  {
+   "name": "geiss + flexi + orb + others - i've had it with this g tree",
+   "file": "cotc-geiss-flexi-orb-others-i-ve-had-it-with-this-g-tree.milk"
+  },
+  {
+   "name": "Geiss - Bipolar X",
+   "file": "geiss-bipolar-x.milk"
+  },
+  {
+   "name": "Geiss - Casino",
+   "file": "geiss-casino.milk"
+  },
+  {
+   "name": "Geiss - Cepia Dither",
+   "file": "cotc-geiss-cepia-dither.milk"
+  },
+  {
+   "name": "Geiss - Cosmic Dust 2 - Laplacian Mix",
+   "file": "cotc-geiss-cosmic-dust-2-laplacian-mix.milk"
+  },
+  {
+   "name": "Geiss - Cosmic Dust 2 - Laplacian Mix maalol mix",
+   "file": "cotc-geiss-cosmic-dust-2-laplacian-mix-maalol-mix.milk"
+  },
+  {
+   "name": "Geiss - Cosmic Dust 2 - Tiny Reaction Diffusion Mix",
+   "file": "cotc-geiss-cosmic-dust-2-tiny-reaction-diffusion-mix.milk"
+  },
+  {
+   "name": "Geiss - Drift",
+   "file": "cotc-geiss-drift.milk"
+  },
+  {
+   "name": "Geiss - Drift (1-02 Version)",
+   "file": "cotc-geiss-drift-1-02-version.milk"
+  },
+  {
+   "name": "Geiss - Electric Storm Half-Digital 2 (Fiesta Mix)",
+   "file": "cotc-geiss-electric-storm-half-digital-2-fiesta-mix.milk"
+  },
+  {
+   "name": "Geiss - Flower",
+   "file": "cotc-geiss-flower.milk"
+  },
+  {
+   "name": "Geiss - Happy Drops",
+   "file": "geiss-happy-drops.milk"
+  },
+  {
+   "name": "Geiss - Motion Blur 2",
+   "file": "cotc-geiss-motion-blur-2.milk"
+  },
+  {
+   "name": "Geiss - Plasma",
+   "file": "cotc-geiss-plasma.milk"
+  },
+  {
+   "name": "Geiss - Reaction Diffusion - Simple Squamous Mix",
+   "file": "cotc-geiss-reaction-diffusion-simple-squamous-mix.milk"
+  },
+  {
+   "name": "Geiss - Reaction Diffusion 2",
+   "file": "cotc-geiss-reaction-diffusion-2.milk"
+  },
+  {
+   "name": "Geiss - Reaction Diffusion 3 (janky diffusion effect warp)",
+   "file": "cotc-geiss-reaction-diffusion-3-janky-diffusion-effect-warp.milk"
+  },
+  {
+   "name": "Geiss - Reaction Diffusion 3 (Janky Ripple Effect again)",
+   "file": "cotc-geiss-reaction-diffusion-3-janky-ripple-effect-again.milk"
+  },
+  {
+   "name": "Geiss - Reaction Diffusion 3 (janky ripples warp)",
+   "file": "cotc-geiss-reaction-diffusion-3-janky-ripples-warp.milk"
+  },
+  {
+   "name": "Geiss - Reaction Diffusion 3 (janky ripples)",
+   "file": "cotc-geiss-reaction-diffusion-3-janky-ripples.milk"
+  },
+  {
+   "name": "geiss - reaction diffusion 3 (rippling leopard skin)",
+   "file": "cotc-geiss-reaction-diffusion-3-rippling-leopard-skin.milk"
+  },
+  {
+   "name": "Geiss - Skin Dots 10",
+   "file": "cotc-geiss-skin-dots-10.milk"
+  },
+  {
+   "name": "Geiss - Skin Dots 10b",
+   "file": "cotc-geiss-skin-dots-10b.milk"
+  },
+  {
+   "name": "Geiss - Skin Dots 10c",
+   "file": "cotc-geiss-skin-dots-10c.milk"
+  },
+  {
+   "name": "Geiss - Skin Dots 11 Crossfire Composite",
+   "file": "cotc-geiss-skin-dots-11-crossfire-composite.milk"
+  },
+  {
+   "name": "Geiss - Skin Dots 11b",
+   "file": "cotc-geiss-skin-dots-11b.milk"
+  },
+  {
+   "name": "Geiss - Skin Dots 9",
+   "file": "cotc-geiss-skin-dots-9.milk"
+  },
+  {
+   "name": "Geiss - Skin Dots Multi-layer 1",
+   "file": "cotc-geiss-skin-dots-multi-layer-1.milk"
+  },
+  {
+   "name": "Geiss - Skin Dots Multi-layer 3 - pig - jembe acid wretch",
+   "file": "cotc-geiss-skin-dots-multi-layer-3-pig-jembe-acid-wretch.milk"
+  },
+  {
+   "name": "Geiss - Tadpole Hunter - mash0000 - humiliate the god with spencer",
+   "file": "cotc-geiss-tadpole-hunter-mash0000-humiliate-the-god-with-spencer.milk"
+  },
+  {
+   "name": "Geiss - Three Kinds Of Amphetamines - mash0000 - jester OD's on back alley clown juice",
+   "file": "cotc-geiss-three-kinds-of-amphetamines-mash0000-jester-od-s-on-back-alley-clown-juice.milk"
+  },
+  {
+   "name": "Geiss - Tokamak Plus Painterly",
+   "file": "cotc-geiss-tokamak-plus-painterly.milk"
+  },
+  {
+   "name": "Geiss - Vapor Echo",
+   "file": "cotc-geiss-vapor-echo.milk"
+  },
+  {
+   "name": "Geiss and Zylot - Reaction Diffusion 3 (Overload Mix 2)",
+   "file": "cotc-geiss-and-zylot-reaction-diffusion-3-overload-mix-2.milk"
+  },
+  {
+   "name": "Geiss, Flexi + Stahlregen - Thumbdrum Tokamak [crossfiring aftermath jelly mashup] yay3",
+   "file": "cotc-geiss-flexi-stahlregen-thumbdrum-tokamak-crossfiring-aftermath-jelly-mashup-yay3.milk"
+  },
+  {
+   "name": "geite' - spooksville roams",
+   "file": "cotc-geite-spooksville-roams.milk"
+  },
+  {
+   "name": "Gentlekid - Cosmic Dust 2 - Digital Data loss",
+   "file": "cotc-gentlekid-cosmic-dust-2-digital-data-loss.milk"
+  },
+  {
+   "name": "goody + amandio c - final hour - eclipse shader rmx",
+   "file": "cotc-goody-amandio-c-final-hour-eclipse-shader-rmx-isosceles-edit.milk"
+  },
+  {
+   "name": "Goody - Aurora Totalis",
+   "file": "cotc-goody-aurora-totalis.milk"
+  },
+  {
+   "name": "Goody - Ego Decontructor",
+   "file": "cotc-goody-ego-decontructor.milk"
+  },
+  {
+   "name": "Goody - In the Passenger Seat with a Head Full of Acid (PS2-0)",
+   "file": "cotc-goody-in-the-passenger-seat-with-a-head-full-of-acid-ps2-0.milk"
+  },
+  {
+   "name": "Goody - Lights in the Sky",
+   "file": "cotc-goody-lights-in-the-sky.milk"
+  },
+  {
+   "name": "Goody - Need",
+   "file": "cotc-goody-need.milk"
+  },
+  {
+   "name": "Goody - Need - Desire remix",
+   "file": "cotc-goody-need-desire-remix.milk"
+  },
+  {
+   "name": "Goody - Need - Transcendance remix",
+   "file": "cotc-goody-need-transcendance-remix.milk"
+  },
+  {
+   "name": "Goody - Vertigo - revisited",
+   "file": "cotc-goody-vertigo-revisited.milk"
+  },
+  {
+   "name": "goody - woven beads",
+   "file": "cotc-goody-woven-beads.milk"
+  },
+  {
+   "name": "goody - woven beads (ps2-0)",
+   "file": "cotc-goody-woven-beads-ps2-0.milk"
+  },
+  {
+   "name": "Goody on mushrooms + Hexcollie n Fyornulis - Cellsmosis (acid angelated)",
+   "file": "cotc-goody-on-mushrooms-hexcollie-n-fyornulis-cellsmosis-acid-angelated.milk"
+  },
+  {
+   "name": "Goody's Fatal Color Attraction (pliant reality remix) PS2-0",
+   "file": "cotc-goody-s-fatal-color-attraction-pliant-reality-remix-ps2-0-isosceles-edit.milk"
+  },
+  {
+   "name": "Goody's Fatal Color Attraction (pliant reality remix) PS2-0",
+   "file": "cotc-goody-s-fatal-color-attraction-pliant-reality-remix-ps2-0.milk"
+  },
+  {
+   "name": "Goody's Fatal Color Attraction PS2-0",
+   "file": "cotc-goody-s-fatal-color-attraction-ps2-0.milk"
+  },
+  {
+   "name": "Goody's Portfolio - Acid Angel",
+   "file": "cotc-goody-s-portfolio-acid-angel.milk"
+  },
+  {
+   "name": "Goody's Unstable Sonic Reactor (Inside of it all remix - aspect fix)",
+   "file": "cotc-goody-s-unstable-sonic-reactor-inside-of-it-all-remix-aspect-fix.milk"
+  },
+  {
+   "name": "Halfbreak + Flexi and goody + geiss + benski - Sparkly LSB Feedback'",
+   "file": "cotc-halfbreak-flexi-and-goody-geiss-benski-sparkly-lsb-feedback.milk"
+  },
+  {
+   "name": "Halfbreak + TonyMilkdrop - Beautiful Sepia - mashmash",
+   "file": "cotc-halfbreak-tonymilkdrop-beautiful-sepia-mashmash.milk"
+  },
+  {
+   "name": "Halfbreak - Caramelize Serpentine",
+   "file": "cotc-halfbreak-caramelize-serpentine.milk"
+  },
+  {
+   "name": "Halfbreak - Last in Nebula",
+   "file": "cotc-halfbreak-last-in-nebula.milk"
+  },
+  {
+   "name": "Hexcollie - Abyssal Dreamscape",
+   "file": "cotc-hexcollie-abyssal-dreamscape.milk"
+  },
+  {
+   "name": "hexcollie - Alex2",
+   "file": "cotc-hexcollie-alex2.milk"
+  },
+  {
+   "name": "Hexcollie - Curly Que (1)",
+   "file": "cotc-hexcollie-curly-que-1.milk"
+  },
+  {
+   "name": "Hexcollie - Demonic Afterimages",
+   "file": "cotc-hexcollie-demonic-afterimages.milk"
+  },
+  {
+   "name": "Hexcollie - First",
+   "file": "cotc-hexcollie-first.milk"
+  },
+  {
+   "name": "Hexcollie - Julian Shader Wars3",
+   "file": "cotc-hexcollie-julian-shader-wars3.milk"
+  },
+  {
+   "name": "Hexcollie - Julian Shader Wars4",
+   "file": "cotc-hexcollie-julian-shader-wars4.milk"
+  },
+  {
+   "name": "Hexcollie - Melodic pulsing leds - mash0000 - vegas doesn't make life less pointless",
+   "file": "cotc-hexcollie-melodic-pulsing-leds-mash0000-vegas-doesn-t-make-life-less-pointless.milk"
+  },
+  {
+   "name": "Hexcollie - Surge",
+   "file": "cotc-hexcollie-surge.milk"
+  },
+  {
+   "name": "Hexcollie - This is where we begin stripped",
+   "file": "cotc-hexcollie-this-is-where-we-begin-stripped.milk"
+  },
+  {
+   "name": "Hexcollie - X warp harsh - klive",
+   "file": "cotc-hexcollie-x-warp-harsh-klive.milk"
+  },
+  {
+   "name": "Hexcollie, Aderassi, BDRV, AdamFX n Flexi - It's a start",
+   "file": "cotc-hexcollie-aderassi-bdrv-adamfx-n-flexi-it-s-a-start.milk"
+  },
+  {
+   "name": "Hexcollie, EoS n Phat - Just an object",
+   "file": "cotc-hexcollie-eos-n-phat-just-an-object.milk"
+  },
+  {
+   "name": "Hexcollie, Flexi n Geiss - Caught in the vortex of the mystery pill",
+   "file": "cotc-hexcollie-flexi-n-geiss-caught-in-the-vortex-of-the-mystery-pill.milk"
+  },
+  {
+   "name": "Hexcollie, shifter, martin - Anime vs The stalion Mang",
+   "file": "cotc-hexcollie-shifter-martin-anime-vs-the-stalion-mang.milk"
+  },
+  {
+   "name": "Hexcollie, TI@N, Suksma n Zylot - BLARFFFF",
+   "file": "cotc-hexcollie-ti-n-suksma-n-zylot-blarffff-isosceles-edit.milk"
+  },
+  {
+   "name": "Hexcollie, TI@N, Suksma n Zylot - BLARFFFF",
+   "file": "cotc-hexcollie-ti-n-suksma-n-zylot-blarffff.milk"
+  },
+  {
+   "name": "hexcollie, ti@n, suksma, zylot n orb - blarffff fire",
+   "file": "cotc-hexcollie-ti-n-suksma-zylot-n-orb-blarffff-fire-isosceles-edit.milk"
+  },
+  {
+   "name": "hexcollie, ti@n, suksma, zylot n orb - blarffff fire",
+   "file": "cotc-hexcollie-ti-n-suksma-zylot-n-orb-blarffff-fire.milk"
+  },
+  {
+   "name": "hexcollie, ti@n, suksma, zylot, orb, martin n flexi - blarffff [thinkin bout u]",
+   "file": "cotc-hexcollie-ti-n-suksma-zylot-orb-martin-n-flexi-blarffff-thinkin-bout-u.milk"
+  },
+  {
+   "name": "hexcollie, ti@n, suksma, zylot, orb, martin n flexi - blarffff roams drugs = stretch time wave packet",
+   "file": "cotc-hexcollie-ti-n-suksma-zylot-orb-martin-n-flexi-blarffff-roams-drugs-stretch-time-wave-packe.milk"
+  },
+  {
+   "name": "Hexcollie, Zylot n Phat - It has to be wrong to have this much fun without any talent",
+   "file": "cotc-hexcollie-zylot-n-phat-it-has-to-be-wrong-to-have-this-much-fun-without-any-talent.milk"
+  },
+  {
+   "name": "hypra-a-astral hypra-a-plane fairlly amazing bullshit",
+   "file": "cotc-hypra-a-astral-hypra-a-plane-fairlly-amazing-bullshit.milk"
+  },
+  {
+   "name": "Illusion & Unchained - New Strategy",
+   "file": "illusion-unchained-new-strategy.milk"
+  },
+  {
+   "name": "Including Adam FX 2 flexi + fishbrain - operation fatcap + Eos Angels of Decay 19 + Hexocollie 6",
+   "file": "cotc-including-adam-fx-2-flexi-fishbrain-operation-fatcap-eos-angels-of-decay-19-hexocollie-6.milk"
+  },
+  {
+   "name": "Including Adam FX 2 flexi + fishbrain - operation fatcap + Fishbrain and WitchCraft",
+   "file": "cotc-including-adam-fx-2-flexi-fishbrain-operation-fatcap-fishbrain-and-witchcraft.milk"
+  },
+  {
+   "name": "InCUbuS - Our Destiny",
+   "file": "cotc-incubus-our-destiny.milk"
+  },
+  {
+   "name": "Inside A Black Whole AdamFX 2 martin - another kind of groove (Ati Fix)Ft Raron Flexi and Rovastar (AdamFX Remix)3",
+   "file": "cotc-inside-a-black-whole-adamfx-2-martin-another-kind-of-groove-ati-fix-ft-raron-flexi-and-rova.milk"
+  },
+  {
+   "name": "Isosceles mashup01",
+   "file": "cotc-isosceles-mashup01.milk"
+  },
+  {
+   "name": "Isosceles mashup02",
+   "file": "cotc-isosceles-mashup02.milk"
+  },
+  {
+   "name": "Isosceles mashup23",
+   "file": "cotc-isosceles-mashup23.milk"
+  },
+  {
+   "name": "Isosceles mashup24",
+   "file": "cotc-isosceles-mashup24.milk"
+  },
+  {
+   "name": "Isosceles mashup25",
+   "file": "cotc-isosceles-mashup25.milk"
+  },
+  {
+   "name": "Jc - Lovely Bones",
+   "file": "cotc-jc-lovely-bones.milk"
+  },
+  {
+   "name": "Jim & Geiss - Bass Zoom Symmetry - mash0000 - the god damn pen is rrrroyal blue",
+   "file": "cotc-jim-geiss-bass-zoom-symmetry-mash0000-the-god-damn-pen-is-rrrroyal-blue.milk"
+  },
+  {
+   "name": "Krash & yin + Phat - Electric universe (uncertainty principle)_remix",
+   "file": "cotc-krash-yin-phat-electric-universe-uncertainty-principle-remix.milk"
+  },
+  {
+   "name": "Krash & yin + Phat - Electric universe (uncertainty principle)_remix_v2",
+   "file": "cotc-krash-yin-phat-electric-universe-uncertainty-principle-remix-v2.milk"
+  },
+  {
+   "name": "Krash & yin + Phat - Electric universe (uncertainty principle)_unknown_mix",
+   "file": "cotc-krash-yin-phat-electric-universe-uncertainty-principle-unknown-mix.milk"
+  },
+  {
+   "name": "Krash & yin - Electric universe (nuclear secrets) (Phat_Carbon_mix)",
+   "file": "cotc-krash-yin-electric-universe-nuclear-secrets-phat-carbon-mix.milk"
+  },
+  {
+   "name": "Krash & yin - Electric universe (nuclear secrets) (Phat_nuleus_mix)",
+   "file": "cotc-krash-yin-electric-universe-nuclear-secrets-phat-nuleus-mix.milk"
+  },
+  {
+   "name": "Krash & yin - Electric universe (uncertainty principle)",
+   "file": "cotc-krash-yin-electric-universe-uncertainty-principle.milk"
+  },
+  {
+   "name": "Krash & yin - Electric universe (variable spin - 004)",
+   "file": "cotc-krash-yin-electric-universe-variable-spin-004.milk"
+  },
+  {
+   "name": "Krash & yin - Electric universe (variable spin)",
+   "file": "cotc-krash-yin-electric-universe-variable-spin.milk"
+  },
+  {
+   "name": "Krash + Rovastar - Rainbow Orb 2 Peacock (Bmelgren's Compelling Vision)",
+   "file": "cotc-krash-rovastar-rainbow-orb-2-peacock-bmelgren-s-compelling-vision.milk"
+  },
+  {
+   "name": "loading doctor",
+   "file": "cotc-loading-doctor.milk"
+  },
+  {
+   "name": "LuX_-_Geiss - spacefurnace",
+   "file": "cotc-lux-geiss-spacefurnace.milk"
+  },
+  {
+   "name": "LuxXx - Absinthe with MC Escher",
+   "file": "cotc-luxxx-absinthe-with-mc-escher.milk"
+  },
+  {
+   "name": "LuxXx - BadBallz",
+   "file": "cotc-luxxx-badballz.milk"
+  },
+  {
+   "name": "LuxXx - Broken Beat Machina i",
+   "file": "cotc-luxxx-broken-beat-machina-i.milk"
+  },
+  {
+   "name": "LuxXx - Flowwerpowwer",
+   "file": "cotc-luxxx-flowwerpowwer.milk"
+  },
+  {
+   "name": "LuxXx - Fuck ur Fractal Muscles I",
+   "file": "cotc-luxxx-fuck-ur-fractal-muscles-i.milk"
+  },
+  {
+   "name": "LuxXx - Geiss - Game of Life 4",
+   "file": "cotc-luxxx-geiss-game-of-life-4.milk"
+  },
+  {
+   "name": "LuxXx - Inhale this Golden Rate Tax Stamp for 025 Credits Off!",
+   "file": "cotc-luxxx-inhale-this-golden-rate-tax-stamp-for-025-credits-off.milk"
+  },
+  {
+   "name": "LuxXx - My Soul i",
+   "file": "cotc-luxxx-my-soul-i.milk"
+  },
+  {
+   "name": "LuxXx - Water Your Pet Goldfish i",
+   "file": "cotc-luxxx-water-your-pet-goldfish-i.milk"
+  },
+  {
+   "name": "LuxXx - When the First Aliens Came b",
+   "file": "cotc-luxxx-when-the-first-aliens-came-b.milk"
+  },
+  {
+   "name": "LuxXx - WIP",
+   "file": "cotc-luxxx-wip-isosceles-edit.milk"
+  },
+  {
+   "name": "LuxXx - WIP",
+   "file": "cotc-luxxx-wip.milk"
+  },
+  {
+   "name": "martin - another kind of groove",
+   "file": "cotc-martin-another-kind-of-groove.milk"
+  },
+  {
+   "name": "Martin - Diabolo",
+   "file": "cotc-martin-diabolo-isosceles-edit.milk"
+  },
+  {
+   "name": "Martin - Diabolo",
+   "file": "cotc-martin-diabolo.milk"
+  },
+  {
+   "name": "martin - hardcore mix 2",
+   "file": "cotc-martin-hardcore-mix-2.milk"
+  },
+  {
+   "name": "martin - hardcore mix 2 (2)",
+   "file": "cotc-martin-hardcore-mix-2-2.milk"
+  },
+  {
+   "name": "martin - lock and release",
+   "file": "cotc-martin-lock-and-release.milk"
+  },
+  {
+   "name": "martin - pendulum in brass ps2",
+   "file": "cotc-martin-pendulum-in-brass-ps2.milk"
+  },
+  {
+   "name": "martin - pendulum in brass ps3",
+   "file": "cotc-martin-pendulum-in-brass-ps3.milk"
+  },
+  {
+   "name": "martin - soma in pink",
+   "file": "cotc-martin-soma-in-pink.milk"
+  },
+  {
+   "name": "martin - sphery tales",
+   "file": "cotc-martin-sphery-tales.milk"
+  },
+  {
+   "name": "martin - sphery tales slow version",
+   "file": "cotc-martin-sphery-tales-slow-version.milk"
+  },
+  {
+   "name": "martin - tunnel race [meta mash] - disciple'",
+   "file": "cotc-martin-tunnel-race-meta-mash-disciple.milk"
+  },
+  {
+   "name": "martin - tunnel race [meta mash] - for rats",
+   "file": "cotc-martin-tunnel-race-meta-mash-for-rats.milk"
+  },
+  {
+   "name": "Martin n AdamFX - Hardcore Mix Collision in Myself",
+   "file": "cotc-martin-n-adamfx-hardcore-mix-collision-in-myself.milk"
+  },
+  {
+   "name": "Martin n AdamFX - Hardcore Mix Collision in Myself Ft - AC",
+   "file": "cotc-martin-n-adamfx-hardcore-mix-collision-in-myself-ft-ac.milk"
+  },
+  {
+   "name": "Martin n AdamFX - Hardcore Mix Collision in Myself Ft - Flexi Shifter n Fishbrain",
+   "file": "cotc-martin-n-adamfx-hardcore-mix-collision-in-myself-ft-flexi-shifter-n-fishbrain.milk"
+  },
+  {
+   "name": "Martin n AdamFX - Hardcore Mix Collision in Myself ft Stahlregen",
+   "file": "cotc-martin-n-adamfx-hardcore-mix-collision-in-myself-ft-stahlregen.milk"
+  },
+  {
+   "name": "Martin n AdamFX - Hardcore Mix Collision in Myself ft Stahlregen - Aderrasi - Geiss - Unchained - Zylot",
+   "file": "cotc-martin-n-adamfx-hardcore-mix-collision-in-myself-ft-stahlregen-aderrasi-geiss-unchained-zyl.milk"
+  },
+  {
+   "name": "Mashup ADAMFX 2 Flexi + Geiss - Bipolar vs reaction diffusion + Another Flexi + Fishbrain  + Flexi And ADAMFX 10",
+   "file": "cotc-mashup-adamfx-2-flexi-geiss-bipolar-vs-reaction-diffusion-another-flexi-fishbrain-flexi-and.milk"
+  },
+  {
+   "name": "men in reverse in reverse time born to breath, not much else",
+   "file": "cotc-men-in-reverse-in-reverse-time-born-to-breath-not-much-else.milk"
+  },
+  {
+   "name": "midgitstraights of majillaen - gunthree spher",
+   "file": "cotc-midgitstraights-of-majillaen-gunthree-spher.milk"
+  },
+  {
+   "name": "Mig_036version3",
+   "file": "cotc-mig-036version3.milk"
+  },
+  {
+   "name": "Mig_091b",
+   "file": "cotc-mig-091b.milk"
+  },
+  {
+   "name": "Mig_COLORFUL9",
+   "file": "cotc-mig-colorful9.milk"
+  },
+  {
+   "name": "Mig_Oscilloscope021",
+   "file": "cotc-mig-oscilloscope021.milk"
+  },
+  {
+   "name": "mrt ei cynical engineers working for a backward system unite in circle jerk",
+   "file": "cotc-mrt-ei-cynical-engineers-working-for-a-backward-system-unite-in-circle-jerk.milk"
+  },
+  {
+   "name": "mrt ei cynical engineers working for a backward system unite in circle jerk oink",
+   "file": "cotc-mrt-ei-cynical-engineers-working-for-a-backward-system-unite-in-circle-jerk-oink.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss - Reaction Diffusion 3",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-reaction-diffusion-3.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss - Reaction Diffusion 34",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-reaction-diffusion-34.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss - Reaction Diffusion 34 + Aurora Industrialis +  Molten Glass",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-reaction-diffusion-34-aurora-industrialis-molten-glass.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss - Reaction Diffusion 34 + Aurora Industrialis +  Shifter ETW",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-reaction-diffusion-34-aurora-industrialis-shifter-etw.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss - Reaction Diffusion 34 + Aurora Industrialis + ORb acid cycle",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-reaction-diffusion-34-aurora-industrialis-orb-acid-cycle.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss - Reaction Diffusion 34 + Geiss and Zylot + Aurora Industrialis + ORb acid cycle  + triptrap",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-reaction-diffusion-34-geiss-and-zylot-aurora-industrialis.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss - Reaction Diffusion 34 + Swelling Spiral",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-reaction-diffusion-34-swelling-spiral.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss - Reaction Diffusion 34 + Swelling Spiral  + Liquid Fire",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-reaction-diffusion-34-swelling-spiral-liquid-fire.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss - Reaction Diffusion 34 + Swelling Spiral  + Liquid Fire  + Geiss an65",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-reaction-diffusion-34-swelling-spiral-liquid-fire-geiss-a.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss and Zylot - Reaction Diffusion 3 (Overload Mix 2)",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-and-zylot-reaction-diffusion-3-overload-mix-2.milk"
+  },
+  {
+   "name": "NeW Adam Master Mashup FX 2 Geiss and Zylot - Reaction Diffusion 3 (Overload Mix 2) AMAZING MASUP Various Workwithlines 8",
+   "file": "cotc-new-adam-master-mashup-fx-2-geiss-and-zylot-reaction-diffusion-3-overload-mix-2-amazing-mas.milk"
+  },
+  {
+   "name": "New Creation Sensation - AdamFx,Flexi,Amandio c n Martin - Star to Another World ft Hexocollie,ShadowH,Geiss n Fishbrain K",
+   "file": "cotc-new-creation-sensation-adamfx-flexi-amandio-c-n-martin-star-to-another-world-ft-hexocollie-.milk"
+  },
+  {
+   "name": "nicklepenultim",
+   "file": "cotc-nicklepenultim.milk"
+  },
+  {
+   "name": "nicklepenultim - the skuzzmuppet",
+   "file": "cotc-nicklepenultim-the-skuzzmuppet.milk"
+  },
+  {
+   "name": "nicklepenultim roam",
+   "file": "cotc-nicklepenultim-roam.milk"
+  },
+  {
+   "name": "Northern Lights II",
+   "file": "cotc-northern-lights-ii.milk"
+  },
+  {
+   "name": "Northern Lights Throbbing Bud",
+   "file": "cotc-northern-lights-throbbing-bud.milk"
+  },
+  {
+   "name": "ORB - Acid in my eyes",
+   "file": "orb-acid-in-my-eyes.milk"
+  },
+  {
+   "name": "ORB - Blade",
+   "file": "cotc-orb-blade.milk"
+  },
+  {
+   "name": "ORB - Cloud Burst",
+   "file": "cotc-orb-cloud-burst.milk"
+  },
+  {
+   "name": "ORB - Cloud Scope",
+   "file": "orb-cloud-scope.milk"
+  },
+  {
+   "name": "ORB - Cosmic Dream",
+   "file": "cotc-orb-cosmic-dream.milk"
+  },
+  {
+   "name": "ORB - Fire and Fumes 2",
+   "file": "cotc-orb-fire-and-fumes-2.milk"
+  },
+  {
+   "name": "ORB - Fire Poi",
+   "file": "cotc-orb-fire-poi.milk"
+  },
+  {
+   "name": "ORB - Fire Poi 2",
+   "file": "cotc-orb-fire-poi-2.milk"
+  },
+  {
+   "name": "orb - inferno - burnt to a crisp - ngdbthzs avoid homozoidne",
+   "file": "cotc-orb-inferno-burnt-to-a-crisp-ngdbthzs-avoid-homozoidne.milk"
+  },
+  {
+   "name": "ORB - Lazer Ride",
+   "file": "cotc-orb-lazer-ride.milk"
+  },
+  {
+   "name": "ORB - Mega Spectrum",
+   "file": "cotc-orb-mega-spectrum.milk"
+  },
+  {
+   "name": "ORB - Mega Spectrum 1-04",
+   "file": "cotc-orb-mega-spectrum-1-04.milk"
+  },
+  {
+   "name": "ORB - Radiation",
+   "file": "orb-radiation.milk"
+  },
+  {
+   "name": "ORB - Radiation2",
+   "file": "cotc-orb-radiation2.milk"
+  },
+  {
+   "name": "ORB - Saturns Rings",
+   "file": "cotc-orb-saturns-rings.milk"
+  },
+  {
+   "name": "ORB - Solar Sail",
+   "file": "cotc-orb-solar-sail.milk"
+  },
+  {
+   "name": "ORB - Space Time",
+   "file": "cotc-orb-space-time.milk"
+  },
+  {
+   "name": "ORB - Space Time2",
+   "file": "cotc-orb-space-time2.milk"
+  },
+  {
+   "name": "ORB - Waaa",
+   "file": "cotc-orb-waaa.milk"
+  },
+  {
+   "name": "ORB - Waaa (Jelly 5-55)",
+   "file": "cotc-orb-waaa-jelly-5-55.milk"
+  },
+  {
+   "name": "ORB - Waaa (LamersAss Remix 1)",
+   "file": "cotc-orb-waaa-lamersass-remix-1.milk"
+  },
+  {
+   "name": "ORB - Waaa (LamersAss Remix 2)",
+   "file": "cotc-orb-waaa-lamersass-remix-2.milk"
+  },
+  {
+   "name": "ORB - Waaa (LamersAss Remix 3)",
+   "file": "cotc-orb-waaa-lamersass-remix-3.milk"
+  },
+  {
+   "name": "ORB - Waaa (LamersAss Remix 4)",
+   "file": "cotc-orb-waaa-lamersass-remix-4.milk"
+  },
+  {
+   "name": "ORB - Waaa (LamersAss Remix 5)",
+   "file": "cotc-orb-waaa-lamersass-remix-5.milk"
+  },
+  {
+   "name": "ORB - Wheel of Fire",
+   "file": "cotc-orb-wheel-of-fire.milk"
+  },
+  {
+   "name": "Orbasonic",
+   "file": "orbasonic.milk"
+  },
+  {
+   "name": "Phat + EoS - blah",
+   "file": "cotc-phat-eos-blah.milk"
+  },
+  {
+   "name": "Phat + EoS - blah_Smooth_Colors_morph blah",
+   "file": "cotc-phat-eos-blah-smooth-colors-morph-blah.milk"
+  },
+  {
+   "name": "Phat + EoS - blah_Smooth_Colors_Shadow_Dancer",
+   "file": "cotc-phat-eos-blah-smooth-colors-shadow-dancer.milk"
+  },
+  {
+   "name": "Phat + EoS - blah_Smooth_Colors_Shadow_Dancer_V2",
+   "file": "cotc-phat-eos-blah-smooth-colors-shadow-dancer-v2.milk"
+  },
+  {
+   "name": "Phat + Rovastar + Eo.S. - Square Faces v2",
+   "file": "phat-rovastar-eos-square-faces-v2.milk"
+  },
+  {
+   "name": "Phat + Zylot + Eo.S. - Trippy Rotation",
+   "file": "phat-zylot-eos-trippy-rotation.milk"
+  },
+  {
+   "name": "Phat_Zylot_EoS spiral_Movements",
+   "file": "cotc-phat-zylot-eos-spiral-movements.milk"
+  },
+  {
+   "name": "Phat_Zylot_EoS Trippy_rotation_v2_alt_colours",
+   "file": "cotc-phat-zylot-eos-trippy-rotation-v2-alt-colours.milk"
+  },
+  {
+   "name": "Phat_Zylot_EoS Trippy_rotation_v2_sector_mix",
+   "file": "cotc-phat-zylot-eos-trippy-rotation-v2-sector-mix.milk"
+  },
+  {
+   "name": "Phat_Zylot_EoS Trippy_rotation_v2_sector_mix_alt_colours",
+   "file": "cotc-phat-zylot-eos-trippy-rotation-v2-sector-mix-alt-colours.milk"
+  },
+  {
+   "name": "PieturP - HSL-tunnelvisions_morphing2",
+   "file": "cotc-pieturp-hsl-tunnelvisions-morphing2.milk"
+  },
+  {
+   "name": "PieturP - HSL-tunnelvisions_morphing3",
+   "file": "cotc-pieturp-hsl-tunnelvisions-morphing3.milk"
+  },
+  {
+   "name": "PieturP - HSLtoRGB-swirl",
+   "file": "cotc-pieturp-hsltorgb-swirl.milk"
+  },
+  {
+   "name": "PieturP - stripes-goingFastMix",
+   "file": "cotc-pieturp-stripes-goingfastmix.milk"
+  },
+  {
+   "name": "PieturP - stripes-goingSlowMix",
+   "file": "cotc-pieturp-stripes-goingslowmix.milk"
+  },
+  {
+   "name": "PieturP - stripes-hippiestyle",
+   "file": "cotc-pieturp-stripes-hippiestyle.milk"
+  },
+  {
+   "name": "PieturP - stripes-tvstyle",
+   "file": "cotc-pieturp-stripes-tvstyle.milk"
+  },
+  {
+   "name": "PieturP - Sunflare",
+   "file": "pieturp-sunflare.milk"
+  },
+  {
+   "name": "PieturP - sunflare2",
+   "file": "cotc-pieturp-sunflare2.milk"
+  },
+  {
+   "name": "Pinbi7&stuttler-trackdown",
+   "file": "cotc-pinbi7-stuttler-trackdown.milk"
+  },
+  {
+   "name": "Pithlit - Nova",
+   "file": "cotc-pithlit-nova.milk"
+  },
+  {
+   "name": "Pithlit - Nova(Rainbow mix)",
+   "file": "cotc-pithlit-nova-rainbow-mix.milk"
+  },
+  {
+   "name": "rarian rakista - Cheap Angels",
+   "file": "cotc-rarian-rakista-cheap-angels.milk"
+  },
+  {
+   "name": "rarian rakista - Cheap Angels 23",
+   "file": "cotc-rarian-rakista-cheap-angels-23.milk"
+  },
+  {
+   "name": "rce-ordinary - want (nevermore mix)",
+   "file": "cotc-rce-ordinary-want-nevermore-mix.milk"
+  },
+  {
+   "name": "repressed americans - certain of spectral diffucktion",
+   "file": "cotc-repressed-americans-certain-of-spectral-diffucktion.milk"
+  },
+  {
+   "name": "Rocke - Personal Comet",
+   "file": "cotc-rocke-personal-comet.milk"
+  },
+  {
+   "name": "Rovastar & Geiss - Dynamic Swirls 3 (Broken Destiny Mix)",
+   "file": "cotc-rovastar-geiss-dynamic-swirls-3-broken-destiny-mix.milk"
+  },
+  {
+   "name": "Rovastar & idiot24-7 - Abstract Psychaos",
+   "file": "rovastar-and-idiot24-7-abstract-psychaos.milk"
+  },
+  {
+   "name": "Rovastar & Idiot24-7 - Juanita",
+   "file": "cotc-rovastar-idiot24-7-juanita.milk"
+  },
+  {
+   "name": "Rovastar & Rocke - Answer42 (Trippy Sperm Mix)",
+   "file": "cotc-rovastar-rocke-answer42-trippy-sperm-mix.milk"
+  },
+  {
+   "name": "Rovastar & StudioMusic - Spider In the Mind",
+   "file": "cotc-rovastar-studiomusic-spider-in-the-mind.milk"
+  },
+  {
+   "name": "Rovastar + Geiss - Hyperkaleidoscope Glow 2 Multitonal",
+   "file": "cotc-rovastar-geiss-hyperkaleidoscope-glow-2-multitonal.milk"
+  },
+  {
+   "name": "rovastar + loadus + geiss - tone-mapped fractaldrop 4 (jelly v5)",
+   "file": "cotc-rovastar-loadus-geiss-tone-mapped-fractaldrop-4-jelly-v5.milk"
+  },
+  {
+   "name": "Rovastar + Stahlregen - Touchdown on Jelly Planet (bccn V4)",
+   "file": "cotc-rovastar-stahlregen-touchdown-on-jelly-planet-bccn-v4.milk"
+  },
+  {
+   "name": "Rovastar + Unchained - Life After Pie (Remix)",
+   "file": "cotc-rovastar-unchained-life-after-pie-remix.milk"
+  },
+  {
+   "name": "Rovastar + Unchained - Life After Pie (Remix) girl powa",
+   "file": "cotc-rovastar-unchained-life-after-pie-remix-girl-powa.milk"
+  },
+  {
+   "name": "Rovastar - Dark Ritual (Star of Destiny Denied Mix)",
+   "file": "rovastar-dark-ritual-star-of-destiny-denied-mix.milk"
+  },
+  {
+   "name": "Rovastar - Destiny Star (Starbrust Mix)",
+   "file": "cotc-rovastar-destiny-star-starbrust-mix.milk"
+  },
+  {
+   "name": "Rovastar - Explosive Minds kay",
+   "file": "cotc-rovastar-explosive-minds-kay.milk"
+  },
+  {
+   "name": "Rovastar - Harlequin's Liquid Dragon",
+   "file": "rovastar-harlequins-liquid-dragon.milk"
+  },
+  {
+   "name": "Rovastar - Kronos' Twisted Spawn",
+   "file": "cotc-rovastar-kronos-twisted-spawn.milk"
+  },
+  {
+   "name": "Rovastar - Mosaics Of Ages",
+   "file": "rovastar-mosaics-of-ages.milk"
+  },
+  {
+   "name": "Rovastar - Oozing Resistance",
+   "file": "rovastar-oozing-resistance.milk"
+  },
+  {
+   "name": "Rovastar - VooV's Light Pattern",
+   "file": "cotc-rovastar-voov-s-light-pattern.milk"
+  },
+  {
+   "name": "salvia with chip harris - culminatorics",
+   "file": "cotc-salvia-with-chip-harris-culminatorics.milk"
+  },
+  {
+   "name": "Serge + 158 002",
+   "file": "cotc-serge-158-002.milk"
+  },
+  {
+   "name": "Serge + Adam Eatit Mashup FX 2 martin001",
+   "file": "cotc-serge-adam-eatit-mashup-fx-2-martin001.milk"
+  },
+  {
+   "name": "Serge + martin - crystal palace000",
+   "file": "cotc-serge-martin-crystal-palace000.milk"
+  },
+  {
+   "name": "Serge + martin - crystal palace001",
+   "file": "cotc-serge-martin-crystal-palace001.milk"
+  },
+  {
+   "name": "Serge + martin - crystal palace001b",
+   "file": "cotc-serge-martin-crystal-palace001b.milk"
+  },
+  {
+   "name": "Serge + martin - crystal palace001c",
+   "file": "cotc-serge-martin-crystal-palace001c.milk"
+  },
+  {
+   "name": "Serge circles007b",
+   "file": "cotc-serge-circles007b.milk"
+  },
+  {
+   "name": "sewn to slavish memes",
+   "file": "cotc-sewn-to-slavish-memes.milk"
+  },
+  {
+   "name": "ShadowHarlequin - Crystal Liquid - [EoS + Phat - the lights at night_spikes]",
+   "file": "cotc-shadowharlequin-crystal-liquid-eos-phat-the-lights-at-night-spikes.milk"
+  },
+  {
+   "name": "shifter & fiShbRaiN - witchcraft (i'm melting)",
+   "file": "cotc-shifter-fishbrain-witchcraft-i-m-melting.milk"
+  },
+  {
+   "name": "shifter + flexi - american pie artifactory - never contribute - given 7 inches to bath with",
+   "file": "cotc-shifter-flexi-american-pie-artifactory-never-contribute-given-7-inches-to-bath-with.milk"
+  },
+  {
+   "name": "shifter + geiss - neon pulse (glow mix)",
+   "file": "cotc-shifter-geiss-neon-pulse-glow-mix.milk"
+  },
+  {
+   "name": "shifter - bronchiole (EoS+Phat edit) tethered",
+   "file": "cotc-shifter-bronchiole-eos-phat-edit-tethered.milk"
+  },
+  {
+   "name": "shifter - crosshatch colony beta6 - gaseous lives",
+   "file": "cotc-shifter-crosshatch-colony-beta6-gaseous-lives.milk"
+  },
+  {
+   "name": "shifter - crosshatch colony beta6 - loved to death by nymphs",
+   "file": "cotc-shifter-crosshatch-colony-beta6-loved-to-death-by-nymphs.milk"
+  },
+  {
+   "name": "shifter - crosshatch colony beta6 - loved to death by nymphs and hentai succubi",
+   "file": "cotc-shifter-crosshatch-colony-beta6-loved-to-death-by-nymphs-and-hentai-succubi.milk"
+  },
+  {
+   "name": "shifter - curlique",
+   "file": "shifter-curlique.milk"
+  },
+  {
+   "name": "shifter - dark tides (EoS+phat_whisps of doom mix) - mash0000 - salt dunes time lapse",
+   "file": "cotc-shifter-dark-tides-eos-phat-whisps-of-doom-mix-mash0000-salt-dunes-time-lapse.milk"
+  },
+  {
+   "name": "shifter - flashburn roams use fishing line to keep the spiral plates from touching",
+   "file": "cotc-shifter-flashburn-roams-use-fishing-line-to-keep-the-spiral-plates-from-touching.milk"
+  },
+  {
+   "name": "shifter - fuzzball (implosion)",
+   "file": "cotc-shifter-fuzzball-implosion.milk"
+  },
+  {
+   "name": "shifter - Glassworms Flare",
+   "file": "shifter-glassworms-flare.milk"
+  },
+  {
+   "name": "shifter - glassworms flare (Jelly 5-5)",
+   "file": "cotc-shifter-glassworms-flare-jelly-5-5.milk"
+  },
+  {
+   "name": "shifter - glassworms flare (xbmc speed tweak)",
+   "file": "cotc-shifter-glassworms-flare-xbmc-speed-tweak.milk"
+  },
+  {
+   "name": "shifter - glassworms flare_1",
+   "file": "cotc-shifter-glassworms-flare-1.milk"
+  },
+  {
+   "name": "shifter - glassworms flip",
+   "file": "cotc-shifter-glassworms-flip.milk"
+  },
+  {
+   "name": "shifter - glassworms original",
+   "file": "cotc-shifter-glassworms-original.milk"
+  },
+  {
+   "name": "shifter - ice ripples",
+   "file": "cotc-shifter-ice-ripples.milk"
+  },
+  {
+   "name": "shifter - interference field v3_Phat_Darken_Pop_Edit_v4 EoS edit B dickless",
+   "file": "cotc-shifter-interference-field-v3-phat-darken-pop-edit-v4-eos-edit-b-dickless.milk"
+  },
+  {
+   "name": "shifter - lazerspecs",
+   "file": "cotc-shifter-lazerspecs.milk"
+  },
+  {
+   "name": "shifter - lazerspecs_phat_edit",
+   "file": "cotc-shifter-lazerspecs-phat-edit.milk"
+  },
+  {
+   "name": "shifter - neon pulse",
+   "file": "cotc-shifter-neon-pulse.milk"
+  },
+  {
+   "name": "shifter - neon pulse (reactive)",
+   "file": "cotc-shifter-neon-pulse-reactive.milk"
+  },
+  {
+   "name": "shifter - plasmic",
+   "file": "cotc-shifter-plasmic.milk"
+  },
+  {
+   "name": "shifter - rapid birth",
+   "file": "cotc-shifter-rapid-birth.milk"
+  },
+  {
+   "name": "shifter - rapid birth bright",
+   "file": "cotc-shifter-rapid-birth-bright.milk"
+  },
+  {
+   "name": "shifter - snakeskin",
+   "file": "shifter-snakeskin.milk"
+  },
+  {
+   "name": "shifter - Spectro",
+   "file": "shifter-spectro.milk"
+  },
+  {
+   "name": "shifter - swarm",
+   "file": "shifter-swarm.milk"
+  },
+  {
+   "name": "Shifter-yak(yetanotherkaleidoscope)00",
+   "file": "cotc-shifter-yak-yetanotherkaleidoscope-00.milk"
+  },
+  {
+   "name": "Shifter-yak(yetanotherkaleidoscope)01",
+   "file": "cotc-shifter-yak-yetanotherkaleidoscope-01.milk"
+  },
+  {
+   "name": "Shifter-yak(yetanotherkaleidoscope)02",
+   "file": "cotc-shifter-yak-yetanotherkaleidoscope-02.milk"
+  },
+  {
+   "name": "skipper skipper kiss me hard - slut warm spher",
+   "file": "cotc-skipper-skipper-kiss-me-hard-slut-warm-spher.milk"
+  },
+  {
+   "name": "skipper skipper kiss me hard - thank god for martin nitorami",
+   "file": "cotc-skipper-skipper-kiss-me-hard-thank-god-for-martin-nitorami.milk"
+  },
+  {
+   "name": "skipper skipper kiss me hard - thank god for martin nitorami - a rip in mommy's underwear",
+   "file": "cotc-skipper-skipper-kiss-me-hard-thank-god-for-martin-nitorami-a-rip-in-mommy-s-underwear.milk"
+  },
+  {
+   "name": "skipper skipper kiss me hard - thank god for martin nitorami - a rip in mommy's underwear roams",
+   "file": "cotc-skipper-skipper-kiss-me-hard-thank-god-for-martin-nitorami-a-rip-in-mommy-s-underwear-roams.milk"
+  },
+  {
+   "name": "skipper skipper kiss me hard - thank god for martin nitorami - maps of hell",
+   "file": "cotc-skipper-skipper-kiss-me-hard-thank-god-for-martin-nitorami-maps-of-hell.milk"
+  },
+  {
+   "name": "skipper skipper kiss me hard - thank god for martin nitorami - maps of hell roams saucy",
+   "file": "cotc-skipper-skipper-kiss-me-hard-thank-god-for-martin-nitorami-maps-of-hell-roams-saucy.milk"
+  },
+  {
+   "name": "Stahlregen & AdamFX + flexi + Geiss - Dragonfly Wings (MashUp 26 - Jack's Playful Thumbdrum Planet RMX) - mash0000 - closer",
+   "file": "cotc-stahlregen-adamfx-flexi-geiss-dragonfly-wings-mashup-26-jack-s-playful-thumbdrum-planet-rmx.milk"
+  },
+  {
+   "name": "Stahlregen & bdrv + flexi + Geiss + shifter - Hypno Swirl (MashUp 38 - Coral Trance RMX)",
+   "file": "cotc-stahlregen-bdrv-flexi-geiss-shifter-hypno-swirl-mashup-38-coral-trance-rmx.milk"
+  },
+  {
+   "name": "Stahlregen & Boz + EoS + Phat + Rovastar + Zylot - Machine Code (01010010 01000001 01010111)_2",
+   "file": "cotc-stahlregen-boz-eos-phat-rovastar-zylot-machine-code-01010010-01000001-01010111-2.milk"
+  },
+  {
+   "name": "Stahlregen & EoS + fiShbRaiN + flexi + fvese + Geiss + Rovastar + shifter - Stonecraft (MashUp 19 - Paranormal Reflecto Static Blur RMX)",
+   "file": "cotc-stahlregen-eos-fishbrain-flexi-fvese-geiss-rovastar-shifter-stonecraft-mashup-19-paranormal.milk"
+  },
+  {
+   "name": "Stahlregen & EoS + Geiss + Krash + PieturP + Zylot - Dandelion_2",
+   "file": "cotc-stahlregen-eos-geiss-krash-pieturp-zylot-dandelion-2.milk"
+  },
+  {
+   "name": "Stahlregen & Esotic + Idiot24-7 + Rozzer + Zylot - Digital Heartbeat_3",
+   "file": "cotc-stahlregen-esotic-idiot24-7-rozzer-zylot-digital-heartbeat-3.milk"
+  },
+  {
+   "name": "Stahlregen & fiSHbRaiN + flexi + Geiss + martin + shifter - Stonecraft (martin's metallics)",
+   "file": "cotc-stahlregen-fishbrain-flexi-geiss-martin-shifter-stonecraft-martin-s-metallics.milk"
+  },
+  {
+   "name": "Stahlregen & fiSHbRaiN + flexi + Geiss + shifter - Stonecraft (Dense)",
+   "file": "cotc-stahlregen-fishbrain-flexi-geiss-shifter-stonecraft-dense.milk"
+  },
+  {
+   "name": "stahlregen & fishbrain + flexi + geiss + shifter - stonecraft (glowing)",
+   "file": "cotc-stahlregen-fishbrain-flexi-geiss-shifter-stonecraft-glowing.milk"
+  },
+  {
+   "name": "Stahlregen & fishbrain + geiss + martin - Flowercraft (reflecto upfcku)",
+   "file": "cotc-stahlregen-fishbrain-geiss-martin-flowercraft-reflecto-upfcku.milk"
+  },
+  {
+   "name": "Stahlregen & fishbrain + geiss + martin - Flowercraft (reflecto upfcku) - yaqui graph",
+   "file": "cotc-stahlregen-fishbrain-geiss-martin-flowercraft-reflecto-upfcku-yaqui-graph.milk"
+  },
+  {
+   "name": "Stahlregen & fishbrain + Geiss - Witchcraft (cents)",
+   "file": "cotc-stahlregen-fishbrain-geiss-witchcraft-cents.milk"
+  },
+  {
+   "name": "Stahlregen & fishbrain + Geiss - Witchcraft (Dense)",
+   "file": "cotc-stahlregen-fishbrain-geiss-witchcraft-dense.milk"
+  },
+  {
+   "name": "Stahlregen & fishbrain + Geiss - Witchcraft (Dense)2",
+   "file": "cotc-stahlregen-fishbrain-geiss-witchcraft-dense-2.milk"
+  },
+  {
+   "name": "Stahlregen & flexi + Geiss + shifter - Swirlz (Hue Mix)",
+   "file": "cotc-stahlregen-flexi-geiss-shifter-swirlz-hue-mix.milk"
+  },
+  {
+   "name": "Stahlregen & Flexi + Geiss - Liquidity (Dynamic Swirls) - mess flout tessed",
+   "file": "cotc-stahlregen-flexi-geiss-liquidity-dynamic-swirls-mess-flout-tessed.milk"
+  },
+  {
+   "name": "Stahlregen & Geiss + EoS + Martin + Rovastar - Halcyon Jelly Skin",
+   "file": "cotc-stahlregen-geiss-eos-martin-rovastar-halcyon-jelly-skin.milk"
+  },
+  {
+   "name": "Stahlregen & Geiss + martin - Tiger No5 (random color metal)",
+   "file": "cotc-stahlregen-geiss-martin-tiger-no5-random-color-metal.milk"
+  },
+  {
+   "name": "Stahlregen & Geiss + ORB - Etheral Waves (MashUp 20)",
+   "file": "cotc-stahlregen-geiss-orb-etheral-waves-mashup-20.milk"
+  },
+  {
+   "name": "Stahlregen & Geiss + Rovastar - Fields of Flowers (Jelly 5-5)",
+   "file": "cotc-stahlregen-geiss-rovastar-fields-of-flowers-jelly-5-5.milk"
+  },
+  {
+   "name": "Stahlregen & Geiss + Rovastar - Fields of Flowers (Jelly Zen Gardens)",
+   "file": "cotc-stahlregen-geiss-rovastar-fields-of-flowers-jelly-zen-gardens.milk"
+  },
+  {
+   "name": "Stahlregen & Geiss - Tiger No5 (MashUp 16 - Seizure-Inducing Confetti Kaleidoscope RMX)",
+   "file": "cotc-stahlregen-geiss-tiger-no5-mashup-16-seizure-inducing-confetti-kaleidoscope-rmx.milk"
+  },
+  {
+   "name": "Stahlregen - Bass Pulsing (PS2)",
+   "file": "cotc-stahlregen-bass-pulsing-ps2.milk"
+  },
+  {
+   "name": "Stahlregen - Bass Spectre (PS2)",
+   "file": "cotc-stahlregen-bass-spectre-ps2.milk"
+  },
+  {
+   "name": "Stahlregen - Crossroads (Rainbow Falls)",
+   "file": "cotc-stahlregen-crossroads-rainbow-falls.milk"
+  },
+  {
+   "name": "Stahlregen - Do the Wave",
+   "file": "cotc-stahlregen-do-the-wave.milk"
+  },
+  {
+   "name": "Stahlregen - Do the Wave (V2 - celestial butterfly)",
+   "file": "cotc-stahlregen-do-the-wave-v2-celestial-butterfly.milk"
+  },
+  {
+   "name": "Stahlregen - Do the Wave (V2 minimal - PS2 blur)",
+   "file": "cotc-stahlregen-do-the-wave-v2-minimal-ps2-blur.milk"
+  },
+  {
+   "name": "Stahlregen - Do the Wave (V2 minimal - W)",
+   "file": "cotc-stahlregen-do-the-wave-v2-minimal-w.milk"
+  },
+  {
+   "name": "Stahlregen - Do the Wave (V2)",
+   "file": "cotc-stahlregen-do-the-wave-v2.milk"
+  },
+  {
+   "name": "stahlregen - dots (layered) - suksma world humanvirus replication killgaia mix2",
+   "file": "cotc-stahlregen-dots-layered-suksma-world-humanvirus-replication-killgaia-mix2.milk"
+  },
+  {
+   "name": "stahlregen - dots (layered) - suksma world humanvirus replication killphreqs mix4 - flacc",
+   "file": "cotc-stahlregen-dots-layered-suksma-world-humanvirus-replication-killphreqs-mix4-flacc.milk"
+  },
+  {
+   "name": "Stahlregen - Downpour",
+   "file": "cotc-stahlregen-downpour.milk"
+  },
+  {
+   "name": "Stahlregen - Downpour x Spectre PS2",
+   "file": "cotc-stahlregen-downpour-x-spectre-ps2.milk"
+  },
+  {
+   "name": "Stahlregen - Downpour x Spectre PS2 (Contact Mix)",
+   "file": "cotc-stahlregen-downpour-x-spectre-ps2-contact-mix.milk"
+  },
+  {
+   "name": "Stahlregen - Downpour x Spectre PS2b",
+   "file": "cotc-stahlregen-downpour-x-spectre-ps2b.milk"
+  },
+  {
+   "name": "Stahlregen - Eckshack's Eyeball (floater mix) (Plastic)",
+   "file": "cotc-stahlregen-eckshack-s-eyeball-floater-mix-plastic.milk"
+  },
+  {
+   "name": "Stahlregen - Eckshack's Eyeball (popped eyeball mix)",
+   "file": "cotc-stahlregen-eckshack-s-eyeball-popped-eyeball-mix.milk"
+  },
+  {
+   "name": "Stahlregen - Hyperspace Rainbow",
+   "file": "cotc-stahlregen-hyperspace-rainbow.milk"
+  },
+  {
+   "name": "stahlregen - hypnotron v 0-5",
+   "file": "cotc-stahlregen-hypnotron-v-0-5.milk"
+  },
+  {
+   "name": "Stahlregen - Pulse (Dark)",
+   "file": "cotc-stahlregen-pulse-dark.milk"
+  },
+  {
+   "name": "Stahlregen - sparkling",
+   "file": "cotc-stahlregen-sparkling.milk"
+  },
+  {
+   "name": "Starz in MilkHDFX - Stahlregen & Aderrasi + EoS + Geiss + Unchained + Zylot + Flexi + Martin + AdamFX E",
+   "file": "cotc-starz-in-milkhdfx-stahlregen-aderrasi-eos-geiss-unchained-zylot-flexi-martin-adamfx-e.milk"
+  },
+  {
+   "name": "Starz in MilkHDFX - Stahlregen & Aderrasi + EoS + Geiss + Unchained + Zylot + Flexi + Martin + AdamFX J",
+   "file": "cotc-starz-in-milkhdfx-stahlregen-aderrasi-eos-geiss-unchained-zylot-flexi-martin-adamfx-j.milk"
+  },
+  {
+   "name": "Stuttler - Kaleidoscope From Hell",
+   "file": "cotc-stuttler-kaleidoscope-from-hell.milk"
+  },
+  {
+   "name": "suksma + fishbrain hexcollie martin - bioluminescent aerodynamic poltergeist",
+   "file": "cotc-suksma-fishbrain-hexcollie-martin-bioluminescent-aerodynamic-poltergeist.milk"
+  },
+  {
+   "name": "suksma + rovastar goody geiss rism - 1982 gremlin pinto hybrid 440 block 2000 watts obscura blaster dasd",
+   "file": "cotc-suksma-rovastar-goody-geiss-rism-1982-gremlin-pinto-hybrid-440-block-2000-watts-obscura-bla.milk"
+  },
+  {
+   "name": "suksma + rovaster eos phat gastly geiss stahlgren - copper mine shaft fall",
+   "file": "cotc-suksma-rovaster-eos-phat-gastly-geiss-stahlgren-copper-mine-shaft-fall.milk"
+  },
+  {
+   "name": "suksma + var eos geiss goody - god parasite dissonance palms your soul",
+   "file": "cotc-suksma-var-eos-geiss-goody-god-parasite-dissonance-palms-your-soul.milk"
+  },
+  {
+   "name": "suksma - aaron funcking god and his mod file savvy",
+   "file": "cotc-suksma-aaron-funcking-god-and-his-mod-file-savvy.milk"
+  },
+  {
+   "name": "suksma - aaron funcking god and his mod file savvy2",
+   "file": "cotc-suksma-aaron-funcking-god-and-his-mod-file-savvy2.milk"
+  },
+  {
+   "name": "suksma - accredited omniversidioty",
+   "file": "cotc-suksma-accredited-omniversidioty.milk"
+  },
+  {
+   "name": "suksma - actually i didn't eat last night",
+   "file": "cotc-suksma-actually-i-didn-t-eat-last-night.milk"
+  },
+  {
+   "name": "suksma - adam martin geiss - come into my closet of rot",
+   "file": "cotc-suksma-adam-martin-geiss-come-into-my-closet-of-rot.milk"
+  },
+  {
+   "name": "suksma - and i will have salmon for dinner",
+   "file": "cotc-suksma-and-i-will-have-salmon-for-dinner.milk"
+  },
+  {
+   "name": "suksma - apparitions tear at your b",
+   "file": "cotc-suksma-apparitions-tear-at-your-b.milk"
+  },
+  {
+   "name": "suksma - as for me, i take medicines",
+   "file": "cotc-suksma-as-for-me-i-take-medicines.milk"
+  },
+  {
+   "name": "suksma - as for me, i take medicines2",
+   "file": "cotc-suksma-as-for-me-i-take-medicines2.milk"
+  },
+  {
+   "name": "suksma - at the root of - open the graves",
+   "file": "cotc-suksma-at-the-root-of-open-the-graves.milk"
+  },
+  {
+   "name": "suksma - awareness implodes disappears",
+   "file": "cotc-suksma-awareness-implodes-disappears.milk"
+  },
+  {
+   "name": "suksma - barnacle coated hemoclubbin'",
+   "file": "cotc-suksma-barnacle-coated-hemoclubbin.milk"
+  },
+  {
+   "name": "suksma - Bmelgren & Unchained - Ambrosia Myth (Spinning Rain Mix) - mash0000 - fucked up dreams about a six dimensional",
+   "file": "cotc-suksma-bmelgren-unchained-ambrosia-myth-spinning-rain-mix-mash0000-fucked-up-dreams-about-a.milk"
+  },
+  {
+   "name": "suksma - Bmelgren - Hungry Orbits - mash0000 - sir, i can't help you over here",
+   "file": "cotc-suksma-bmelgren-hungry-orbits-mash0000-sir-i-can-t-help-you-over-here-isosceles-edit.milk"
+  },
+  {
+   "name": "suksma - cad bury chalk let egz + demonlord - i am aware of the fools i follow, there's nothing better to do",
+   "file": "cotc-suksma-cad-bury-chalk-let-egz-demonlord-i-am-aware-of-the-fools-i-follow-there-s-nothing-be.milk"
+  },
+  {
+   "name": "suksma - camden defib lancaster tucker's neck",
+   "file": "cotc-suksma-camden-defib-lancaster-tucker-s-neck.milk"
+  },
+  {
+   "name": "suksma - circle of the taeyrunts",
+   "file": "cotc-suksma-circle-of-the-taeyrunts.milk"
+  },
+  {
+   "name": "suksma - circle of the taeyrunts, phairess imbularse deign offal",
+   "file": "cotc-suksma-circle-of-the-taeyrunts-phairess-imbularse-deign-offal.milk"
+  },
+  {
+   "name": "suksma - confetti manslut",
+   "file": "cotc-suksma-confetti-manslut.milk"
+  },
+  {
+   "name": "suksma - cuneinformal basilihistrionix",
+   "file": "cotc-suksma-cuneinformal-basilihistrionix.milk"
+  },
+  {
+   "name": "suksma - Dark One - Clouds - das yi hyper phosphene ejaculate",
+   "file": "cotc-suksma-dark-one-clouds-das-yi-hyper-phosphene-ejaculate.milk"
+  },
+  {
+   "name": "suksma - Dark One - Clouds - i forcibly shoved the crowbar down my skeletal remain",
+   "file": "cotc-suksma-dark-one-clouds-i-forcibly-shoved-the-crowbar-down-my-skeletal-remain.milk"
+  },
+  {
+   "name": "suksma - daryl feels my hellish lonliness",
+   "file": "cotc-suksma-daryl-feels-my-hellish-lonliness.milk"
+  },
+  {
+   "name": "suksma - daryl feels my hellish lonliness - creamy layers of junk mail drips with soul",
+   "file": "cotc-suksma-daryl-feels-my-hellish-lonliness-creamy-layers-of-junk-mail-drips-with-soul.milk"
+  },
+  {
+   "name": "suksma - deconstrue orbaet",
+   "file": "cotc-suksma-deconstrue-orbaet.milk"
+  },
+  {
+   "name": "suksma - descentive maxhorroral fences",
+   "file": "cotc-suksma-descentive-maxhorroral-fences.milk"
+  },
+  {
+   "name": "suksma - distort crops of horror torture",
+   "file": "cotc-suksma-distort-crops-of-horror-torture.milk"
+  },
+  {
+   "name": "suksma - distort crops of horror torture - blackode",
+   "file": "cotc-suksma-distort-crops-of-horror-torture-blackode.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake + demonlord - blood in your eyes again - flacc",
+   "file": "cotc-suksma-dotes-hostile-undertake-demonlord-blood-in-your-eyes-again-flacc.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake + demonlord - blood in your eyes again - flacc roam3",
+   "file": "cotc-suksma-dotes-hostile-undertake-demonlord-blood-in-your-eyes-again-flacc-roam3.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - autoclayve - flacc das yi",
+   "file": "cotc-suksma-dotes-hostile-undertake-autoclayve-flacc-das-yi.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - autoclayve - flacc das yi roam",
+   "file": "cotc-suksma-dotes-hostile-undertake-autoclayve-flacc-das-yi-roam.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - dying visions2 - flacc roams thee 'big rip' of wills",
+   "file": "cotc-suksma-dotes-hostile-undertake-dying-visions2-flacc-roams-thee-big-rip-of-wills.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - dying visions2 - flacc roams thee 'big rip' of wills rce beats",
+   "file": "cotc-suksma-dotes-hostile-undertake-dying-visions2-flacc-roams-thee-big-rip-of-wills-rce-beats.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - fed shd",
+   "file": "cotc-suksma-dotes-hostile-undertake-fed-shd.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - finished breathing sir - flacc",
+   "file": "cotc-suksma-dotes-hostile-undertake-finished-breathing-sir-flacc.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - finished breathing sir flacc roam",
+   "file": "cotc-suksma-dotes-hostile-undertake-finished-breathing-sir-flacc-roam.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - j4+ - flacc",
+   "file": "cotc-suksma-dotes-hostile-undertake-j4-flacc.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - j4+ - flacc - bryan fnord kool aid",
+   "file": "cotc-suksma-dotes-hostile-undertake-j4-flacc-bryan-fnord-kool-aid.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - j4+2",
+   "file": "cotc-suksma-dotes-hostile-undertake-j4-2.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - offx - flacc",
+   "file": "cotc-suksma-dotes-hostile-undertake-offx-flacc.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - one too many days under the iron - flacc",
+   "file": "cotc-suksma-dotes-hostile-undertake-one-too-many-days-under-the-iron-flacc.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - pacific heights - flacc roams higher self lower self battles",
+   "file": "cotc-suksma-dotes-hostile-undertake-pacific-heights-flacc-roams-higher-self-lower-self-battles.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - painterly oil reflection - flacc spher",
+   "file": "cotc-suksma-dotes-hostile-undertake-painterly-oil-reflection-flacc-spher.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - yada yaka yada - flacc spher",
+   "file": "cotc-suksma-dotes-hostile-undertake-yada-yaka-yada-flacc-spher.milk"
+  },
+  {
+   "name": "suksma - dotes hostile undertake - you can buy hate - flacc",
+   "file": "cotc-suksma-dotes-hostile-undertake-you-can-buy-hate-flacc.milk"
+  },
+  {
+   "name": "suksma - dotes var - eyes built to fuck - flacc - when we touch, i get disgusted",
+   "file": "cotc-suksma-dotes-var-eyes-built-to-fuck-flacc-when-we-touch-i-get-disgusted.milk"
+  },
+  {
+   "name": "suksma - dotes var - eyes built to fuck - flacc - when we touch, i get disgusted roam2",
+   "file": "cotc-suksma-dotes-var-eyes-built-to-fuck-flacc-when-we-touch-i-get-disgusted-roam2.milk"
+  },
+  {
+   "name": "suksma - dotes var - eyes built to fuck - flacc - when we touch, i get disgusted roam3",
+   "file": "cotc-suksma-dotes-var-eyes-built-to-fuck-flacc-when-we-touch-i-get-disgusted-roam3.milk"
+  },
+  {
+   "name": "suksma - ed geining hateops - flx if it is selfish to have your focus, then i am an ever unsatisfied hedonist - 1000 zeroes",
+   "file": "cotc-suksma-ed-geining-hateops-flx-if-it-is-selfish-to-have-your-focus-then-i-am-an-ever-unsatis.milk"
+  },
+  {
+   "name": "suksma - ed geining hateops - flx maggotillion flacc",
+   "file": "cotc-suksma-ed-geining-hateops-flx-maggotillion-flacc.milk"
+  },
+  {
+   "name": "suksma - enough strange candles to lay",
+   "file": "cotc-suksma-enough-strange-candles-to-lay.milk"
+  },
+  {
+   "name": "suksma - estrangedaholic grandfather cloques",
+   "file": "cotc-suksma-estrangedaholic-grandfather-cloques.milk"
+  },
+  {
+   "name": "suksma - everyone knows your alleged secret, none care but to whisper and laugh and quickly move on2",
+   "file": "cotc-suksma-everyone-knows-your-alleged-secret-none-care-but-to-whisper-and-laugh-and-quickly-mo.milk"
+  },
+  {
+   "name": "suksma - farming equipment - ice shower",
+   "file": "cotc-suksma-farming-equipment-ice-shower.milk"
+  },
+  {
+   "name": "suksma - feeling abort",
+   "file": "cotc-suksma-feeling-abort.milk"
+  },
+  {
+   "name": "suksma - feeling ignore",
+   "file": "cotc-suksma-feeling-ignore.milk"
+  },
+  {
+   "name": "suksma - feeling retry",
+   "file": "cotc-suksma-feeling-retry.milk"
+  },
+  {
+   "name": "suksma - fickle will - dive - fed shd",
+   "file": "cotc-suksma-fickle-will-dive-fed-shd.milk"
+  },
+  {
+   "name": "suksma - fig leaves can't cover that much",
+   "file": "cotc-suksma-fig-leaves-can-t-cover-that-much.milk"
+  },
+  {
+   "name": "suksma - fiShbRaiN - witchcraft (phugly megalopolish remix)",
+   "file": "cotc-suksma-fishbrain-witchcraft-phugly-megalopolish-remix.milk"
+  },
+  {
+   "name": "suksma - flaming bag of wisconsin - i being the last thing you remember is the last thing i remember roams satanick ckristianity",
+   "file": "cotc-suksma-flaming-bag-of-wisconsin-i-being-the-last-thing-you-remember-is-the-last-thing-i-rem.milk"
+  },
+  {
+   "name": "suksma - flaring squamoid mode placement",
+   "file": "cotc-suksma-flaring-squamoid-mode-placement.milk"
+  },
+  {
+   "name": "suksma - flukerication machinist",
+   "file": "cotc-suksma-flukerication-machinist.milk"
+  },
+  {
+   "name": "suksma - foldrinymicull",
+   "file": "cotc-suksma-foldrinymicull.milk"
+  },
+  {
+   "name": "suksma - foolish mash",
+   "file": "cotc-suksma-foolish-mash.milk"
+  },
+  {
+   "name": "suksma - frustratingly incomplete wasteland",
+   "file": "cotc-suksma-frustratingly-incomplete-wasteland.milk"
+  },
+  {
+   "name": "suksma - g-martin m-m w-!mu$ wp-m c-m - getting beat isn't embarrassing, it's no one cares",
+   "file": "cotc-suksma-g-martin-m-m-w-mu-wp-m-c-m-getting-beat-isn-t-embarrassing-it-s-no-one-cares.milk"
+  },
+  {
+   "name": "suksma - g-martin m-m w-fishbrain wp-m c-m - tanked on pure neoepinephrine",
+   "file": "cotc-suksma-g-martin-m-m-w-fishbrain-wp-m-c-m-tanked-on-pure-neoepinephrine.milk"
+  },
+  {
+   "name": "suksma - g-thea ceo m-zylo v w-27su om wp-xxx c-stah j5+ - heiyin taiyang",
+   "file": "cotc-suksma-g-thea-ceo-m-zylo-v-w-27su-om-wp-xxx-c-stah-j5-heiyin-taiyang.milk"
+  },
+  {
+   "name": "suksma - gapes to spelunkcide - dada hate art isn't art",
+   "file": "cotc-suksma-gapes-to-spelunkcide-dada-hate-art-isn-t-art.milk"
+  },
+  {
+   "name": "suksma - geiss + dotes - holiday hidden in plain sight clown",
+   "file": "cotc-suksma-geiss-dotes-holiday-hidden-in-plain-sight-clown.milk"
+  },
+  {
+   "name": "suksma - geiss + dotes orb",
+   "file": "cotc-suksma-geiss-dotes-orb.milk"
+  },
+  {
+   "name": "suksma - geiss + dotes orb extreme elegance",
+   "file": "cotc-suksma-geiss-dotes-orb-extreme-elegance.milk"
+  },
+  {
+   "name": "suksma - geiss + dotes roams",
+   "file": "cotc-suksma-geiss-dotes-roams.milk"
+  },
+  {
+   "name": "suksma - geiss + dotes roams proph",
+   "file": "cotc-suksma-geiss-dotes-roams-proph.milk"
+  },
+  {
+   "name": "suksma - gss,sth - hogwoman style - deaf delphying - flacc",
+   "file": "cotc-suksma-gss-sth-hogwoman-style-deaf-delphying-flacc.milk"
+  },
+  {
+   "name": "suksma - gss,sth - hogwoman style - deaf delphying - flacc signal propagation rhythm",
+   "file": "cotc-suksma-gss-sth-hogwoman-style-deaf-delphying-flacc-signal-propagation-rhythm.milk"
+  },
+  {
+   "name": "suksma - gss,sth - hogwoman style - incantation - onward to golgotha - christening the afterbirth - flacc",
+   "file": "cotc-suksma-gss-sth-hogwoman-style-incantation-onward-to-golgotha-christening-the-afterbirth-fla.milk"
+  },
+  {
+   "name": "suksma - gss,sth - hogwoman style - starin' at sports carscryin' - schnig - flacc",
+   "file": "cotc-suksma-gss-sth-hogwoman-style-starin-at-sports-carscryin-schnig-flacc.milk"
+  },
+  {
+   "name": "suksma - her sideways crawl through your bank accounts",
+   "file": "cotc-suksma-her-sideways-crawl-through-your-bank-accounts.milk"
+  },
+  {
+   "name": "suksma - hordes and legions of unborn",
+   "file": "cotc-suksma-hordes-and-legions-of-unborn.milk"
+  },
+  {
+   "name": "suksma - hypnocinagenic drift",
+   "file": "cotc-suksma-hypnocinagenic-drift.milk"
+  },
+  {
+   "name": "suksma - indecision about how to die - decision made",
+   "file": "cotc-suksma-indecision-about-how-to-die-decision-made.milk"
+  },
+  {
+   "name": "suksma - Jim & Geiss - Inverse Bass Zoom - mash0000 - aim your scream toward the avalanche",
+   "file": "cotc-suksma-jim-geiss-inverse-bass-zoom-mash0000-aim-your-scream-toward-the-avalanche.milk"
+  },
+  {
+   "name": "suksma - lackstastique - j4+",
+   "file": "cotc-suksma-lackstastique-j4.milk"
+  },
+  {
+   "name": "suksma - last thing i remember was reading tombstones",
+   "file": "cotc-suksma-last-thing-i-remember-was-reading-tombstones.milk"
+  },
+  {
+   "name": "suksma - log smell via gandalf pipeweed taint",
+   "file": "cotc-suksma-log-smell-via-gandalf-pipeweed-taint.milk"
+  },
+  {
+   "name": "suksma - log smell via gandalf pipeweed taint - flashies",
+   "file": "cotc-suksma-log-smell-via-gandalf-pipeweed-taint-flashies.milk"
+  },
+  {
+   "name": "suksma - log smell via gandalf pipeweed taint - flashies2",
+   "file": "cotc-suksma-log-smell-via-gandalf-pipeweed-taint-flashies2.milk"
+  },
+  {
+   "name": "suksma - moistened gills in latent galaxy raggy",
+   "file": "cotc-suksma-moistened-gills-in-latent-galaxy-raggy.milk"
+  },
+  {
+   "name": "suksma - movement within the trout - i love you, i thank you, it meant everything, don't forget",
+   "file": "cotc-suksma-movement-within-the-trout-i-love-you-i-thank-you-it-meant-everything-don-t-forget.milk"
+  },
+  {
+   "name": "suksma - mtn,flx - flacc",
+   "file": "cotc-suksma-mtn-flx-flacc.milk"
+  },
+  {
+   "name": "suksma - mtn,flx - flacc - choilan - collapsar",
+   "file": "cotc-suksma-mtn-flx-flacc-choilan-collapsar.milk"
+  },
+  {
+   "name": "suksma - mtn,flx - flacc - choilan - duncan dodo boid dna kodak whore",
+   "file": "cotc-suksma-mtn-flx-flacc-choilan-duncan-dodo-boid-dna-kodak-whore.milk"
+  },
+  {
+   "name": "suksma - mtn,flx - flacc - choilan - stenter phi",
+   "file": "cotc-suksma-mtn-flx-flacc-choilan-stenter-phi.milk"
+  },
+  {
+   "name": "suksma - mtn,flx - flacc roam3",
+   "file": "cotc-suksma-mtn-flx-flacc-roam3.milk"
+  },
+  {
+   "name": "suksma - mundane side of eden",
+   "file": "cotc-suksma-mundane-side-of-eden.milk"
+  },
+  {
+   "name": "suksma - my malice tears space time fabric putting black holes to shame",
+   "file": "cotc-suksma-my-malice-tears-space-time-fabric-putting-black-holes-to-shame.milk"
+  },
+  {
+   "name": "suksma - my malice tears space time fabric putting black holes to shame roam2",
+   "file": "cotc-suksma-my-malice-tears-space-time-fabric-putting-black-holes-to-shame-roam2.milk"
+  },
+  {
+   "name": "suksma - never churchmouth",
+   "file": "cotc-suksma-never-churchmouth.milk"
+  },
+  {
+   "name": "suksma - never poo",
+   "file": "cotc-suksma-never-poo.milk"
+  },
+  {
+   "name": "suksma - never throck",
+   "file": "cotc-suksma-never-throck.milk"
+  },
+  {
+   "name": "suksma - no grip chute reinvents terror",
+   "file": "cotc-suksma-no-grip-chute-reinvents-terror.milk"
+  },
+  {
+   "name": "suksma - no, i don't know what the hell it is, but i'm eating it for mind lunch - + demonlard - axed me to say some mc rhymes",
+   "file": "cotc-suksma-no-i-don-t-know-what-the-hell-it-is-but-i-m-eating-it-for-mind-lunch-demonlard-axed-.milk"
+  },
+  {
+   "name": "suksma - nothing to remember you by - logsmeltitdealtit",
+   "file": "cotc-suksma-nothing-to-remember-you-by-logsmeltitdealtit.milk"
+  },
+  {
+   "name": "suksma - nothing to remember you by - logsmeltitdealtit2",
+   "file": "cotc-suksma-nothing-to-remember-you-by-logsmeltitdealtit2.milk"
+  },
+  {
+   "name": "suksma - now for only $19-95, you can pray to a whole array of saviors",
+   "file": "cotc-suksma-now-for-only-19-95-you-can-pray-to-a-whole-array-of-saviors.milk"
+  },
+  {
+   "name": "suksma - now for only $19-95, you can pray to a whole array of saviors2",
+   "file": "cotc-suksma-now-for-only-19-95-you-can-pray-to-a-whole-array-of-saviors2.milk"
+  },
+  {
+   "name": "suksma - passive probabilistic roaming",
+   "file": "cotc-suksma-passive-probabilistic-roaming.milk"
+  },
+  {
+   "name": "suksma - passive probabilistic roaming coin gods",
+   "file": "cotc-suksma-passive-probabilistic-roaming-coin-gods.milk"
+  },
+  {
+   "name": "suksma - penattrition - geiss crossfire shaders",
+   "file": "cotc-suksma-penattrition-geiss-crossfire-shaders.milk"
+  },
+  {
+   "name": "suksma - phairess weale + mrt,flx",
+   "file": "cotc-suksma-phairess-weale-mrt-flx.milk"
+  },
+  {
+   "name": "suksma - purple 9-d rubber coins embossed with cataverses",
+   "file": "cotc-suksma-purple-9-d-rubber-coins-embossed-with-cataverses.milk"
+  },
+  {
+   "name": "suksma - question authority, take what you want, be a nihilist",
+   "file": "cotc-suksma-question-authority-take-what-you-want-be-a-nihilist.milk"
+  },
+  {
+   "name": "suksma - race for hot dog - log smell 2",
+   "file": "cotc-suksma-race-for-hot-dog-log-smell-2.milk"
+  },
+  {
+   "name": "suksma - rechivalrizing tents",
+   "file": "cotc-suksma-rechivalrizing-tents.milk"
+  },
+  {
+   "name": "suksma - ritually invoking the irrational slaves",
+   "file": "cotc-suksma-ritually-invoking-the-irrational-slaves.milk"
+  },
+  {
+   "name": "suksma - salutatorian's teat",
+   "file": "cotc-suksma-salutatorian-s-teat.milk"
+  },
+  {
+   "name": "suksma - squasm minor plot frugal koonut kalifee",
+   "file": "cotc-suksma-squasm-minor-plot-frugal-koonut-kalifee.milk"
+  },
+  {
+   "name": "suksma - this pain was saved for you - maggot filigree",
+   "file": "cotc-suksma-this-pain-was-saved-for-you-maggot-filigree-isosceles-edit.milk"
+  },
+  {
+   "name": "suksma - this pain was saved for you - roams stephen hill hos",
+   "file": "cotc-suksma-this-pain-was-saved-for-you-roams-stephen-hill-hos-isosceles-edit.milk"
+  },
+  {
+   "name": "suksma - this pain was saved for you - roams stephen hill hos",
+   "file": "cotc-suksma-this-pain-was-saved-for-you-roams-stephen-hill-hos.milk"
+  },
+  {
+   "name": "suksma - time is a prison",
+   "file": "cotc-suksma-time-is-a-prison.milk"
+  },
+  {
+   "name": "suksma - trapstract",
+   "file": "cotc-suksma-trapstract.milk"
+  },
+  {
+   "name": "suksma - truth, rarity",
+   "file": "cotc-suksma-truth-rarity-isosceles-edit02.milk"
+  },
+  {
+   "name": "suksma - truth, rarity",
+   "file": "cotc-suksma-truth-rarity-isosceles-edit03.milk"
+  },
+  {
+   "name": "suksma - truth, rarity",
+   "file": "cotc-suksma-truth-rarity-isosceles-edit05.milk"
+  },
+  {
+   "name": "suksma - truth, rarity",
+   "file": "cotc-suksma-truth-rarity-isosceles-edit08.milk"
+  },
+  {
+   "name": "suksma - truth, rarity",
+   "file": "cotc-suksma-truth-rarity-isosceles-edit09.milk"
+  },
+  {
+   "name": "suksma - truth, raritys",
+   "file": "cotc-suksma-truth-raritys-isosceles-edit-11.milk"
+  },
+  {
+   "name": "suksma - twist fiber wrap cut circulation",
+   "file": "cotc-suksma-twist-fiber-wrap-cut-circulation.milk"
+  },
+  {
+   "name": "suksma - type o negative - world coming down",
+   "file": "cotc-suksma-type-o-negative-world-coming-down.milk"
+  },
+  {
+   "name": "suksma - uhnfareknesce roosta conflarian",
+   "file": "cotc-suksma-uhnfareknesce-roosta-conflarian.milk"
+  },
+  {
+   "name": "suksma - water cooled red uranium vs dotes - here, have a hoho - flacc+ - grey budget (never ending babes)",
+   "file": "cotc-suksma-water-cooled-red-uranium-vs-dotes-here-have-a-hoho-flacc-grey-budget-never-ending-ba.milk"
+  },
+  {
+   "name": "suksma - youtube PQsWLhvuKk8 - something else dumb",
+   "file": "cotc-suksma-youtube-pqswlhvukk8-something-else-dumb.milk"
+  },
+  {
+   "name": "Syst3mFailur - phat - EoS planetfunk-tracers(devilglobe-4)",
+   "file": "cotc-syst3mfailur-phat-eos-planetfunk-tracers-devilglobe-4.milk"
+  },
+  {
+   "name": "Syst3mFailur - satanic ring",
+   "file": "cotc-syst3mfailur-satanic-ring.milk"
+  },
+  {
+   "name": "Syst3mFailur - satanic ring V2",
+   "file": "cotc-syst3mfailur-satanic-ring-v2.milk"
+  },
+  {
+   "name": "Syst3mFailur - satanic ring_Phat+EoS_DIEty_FREEquency_Remix",
+   "file": "cotc-syst3mfailur-satanic-ring-phat-eos-diety-freequency-remix.milk"
+  },
+  {
+   "name": "Tag - Cradle of Life(remix of yin 315)",
+   "file": "cotc-tag-cradle-of-life-remix-of-yin-315.milk"
+  },
+  {
+   "name": "Telek-goodoldcollingwoodforever",
+   "file": "cotc-telek-goodoldcollingwoodforever-isosceles-edit.milk"
+  },
+  {
+   "name": "Telek-goodoldcollingwoodforever",
+   "file": "cotc-telek-goodoldcollingwoodforever.milk"
+  },
+  {
+   "name": "The NG + flexi + bdrv - ultramix#05 [alien complex mix] [underground]",
+   "file": "cotc-the-ng-flexi-bdrv-ultramix-05-alien-complex-mix-underground.milk"
+  },
+  {
+   "name": "The NG + martin + Flexi - witchcraft (When Lines Get Desperate)",
+   "file": "cotc-the-ng-martin-flexi-witchcraft-when-lines-get-desperate-isosceles-edit.milk"
+  },
+  {
+   "name": "The NG + Stahlregen & Boz + EoS + Geiss + Phat + Rovastar + Zylot + Flexi + martin + Fishbrain - Machine Code (In The Wind Tunnel)",
+   "file": "cotc-the-ng-stahlregen-boz-eos-geiss-phat-rovastar-zylot-flexi-martin-fishbrain-machine-code-in-.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Angels Of Glory [Flexi - an excuse taken back + alien complex]",
+   "file": "cotc-tonymilkdrop-angels-of-glory-flexi-an-excuse-taken-back-alien-complex-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Angels Of Glory [Flexi - don't play with those kids + multiverse]",
+   "file": "cotc-tonymilkdrop-angels-of-glory-flexi-don-t-play-with-those-kids-multiverse-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Angels Of Glory [Flexi - safer sex + alien complex]",
+   "file": "cotc-tonymilkdrop-angels-of-glory-flexi-safer-sex-alien-complex-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Angels Of Glory [Flexi - safer sex + multiverse]",
+   "file": "cotc-tonymilkdrop-angels-of-glory-flexi-safer-sex-multiverse-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Go To Heaven",
+   "file": "cotc-tonymilkdrop-go-to-heaven-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Nuclear [Flexi - why even bother + alien complex]",
+   "file": "cotc-tonymilkdrop-nuclear-flexi-why-even-bother-alien-complex-isosceles-edit1.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Nuclear [Flexi - why even bother + alien complex]",
+   "file": "cotc-tonymilkdrop-nuclear-flexi-why-even-bother-alien-complex-isosceles-edit2.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Nuclear [Flexi - why even bother + alien complex]",
+   "file": "cotc-tonymilkdrop-nuclear-flexi-why-even-bother-alien-complex.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Rhythm Of My Life [Flexi - alien complex]",
+   "file": "cotc-tonymilkdrop-rhythm-of-my-life-flexi-alien-complex-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Rhythm Of My Life [Flexi - alien complex]",
+   "file": "cotc-tonymilkdrop-rhythm-of-my-life-flexi-alien-complex.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Rhythm Of My Life [Flexi - multiverse]",
+   "file": "cotc-tonymilkdrop-rhythm-of-my-life-flexi-multiverse-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Rhythm Of My Life [Flexi - multiverse]",
+   "file": "cotc-tonymilkdrop-rhythm-of-my-life-flexi-multiverse.milk"
+  },
+  {
+   "name": "TonyMilkdrop - This Is A Painting [Flexi - let's trade + techstyle]",
+   "file": "cotc-tonymilkdrop-this-is-a-painting-flexi-let-s-trade-techstyle-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Tricolors [Flexi - gettogether + alien complex]",
+   "file": "cotc-tonymilkdrop-tricolors-flexi-gettogether-alien-complex-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Tricolors [Flexi - gettogether + multiverse]",
+   "file": "cotc-tonymilkdrop-tricolors-flexi-gettogether-multiverse-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Tricolors [Flexi - have you listened anyway + alien complex]",
+   "file": "cotc-tonymilkdrop-tricolors-flexi-have-you-listened-anyway-alien-complex-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Tricolors [Flexi - priming + alien complex]",
+   "file": "cotc-tonymilkdrop-tricolors-flexi-priming-alien-complex-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Tricolors [Flexi - pump up the jam + alien complex]",
+   "file": "cotc-tonymilkdrop-tricolors-flexi-pump-up-the-jam-alien-complex-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Tricolors [Flexi - pump up the jam + multiverse]",
+   "file": "cotc-tonymilkdrop-tricolors-flexi-pump-up-the-jam-multiverse-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Tricolors [Flexi - the psyched out about loop + alien complex]",
+   "file": "cotc-tonymilkdrop-tricolors-flexi-the-psyched-out-about-loop-alien-complex-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Tricolors [Flexi - the touch and the tough + alien complex]",
+   "file": "cotc-tonymilkdrop-tricolors-flexi-the-touch-and-the-tough-alien-complex-isosceles-edit.milk"
+  },
+  {
+   "name": "TonyMilkdrop - Tricolors [Flexi - true meaning + alien complex]",
+   "file": "cotc-tonymilkdrop-tricolors-flexi-true-meaning-alien-complex-isosceles-edit.milk"
+  },
+  {
+   "name": "Tripgnosis - Acid Astralmatics",
+   "file": "cotc-tripgnosis-acid-astralmatics.milk"
+  },
+  {
+   "name": "Tripgnosis - Astral Calculations 5",
+   "file": "cotc-tripgnosis-astral-calculations-5.milk"
+  },
+  {
+   "name": "Tripgnosis - Astralacid",
+   "file": "cotc-tripgnosis-astralacid.milk"
+  },
+  {
+   "name": "Tripgnosis - Circular Unlogic",
+   "file": "cotc-tripgnosis-circular-unlogic.milk"
+  },
+  {
+   "name": "Tripgnosis - Diffused Mana pattern 2",
+   "file": "cotc-tripgnosis-diffused-mana-pattern-2.milk"
+  },
+  {
+   "name": "Tripgnosis - Firestar",
+   "file": "cotc-tripgnosis-firestar.milk"
+  },
+  {
+   "name": "Tripgnosis - Firesticks",
+   "file": "cotc-tripgnosis-firesticks-isosceles-edit04.milk"
+  },
+  {
+   "name": "Tripgnosis - FlameOrb",
+   "file": "cotc-tripgnosis-flameorb.milk"
+  },
+  {
+   "name": "Tripgnosis - Hypesurrealism",
+   "file": "cotc-tripgnosis-hypesurrealism.milk"
+  },
+  {
+   "name": "Tripgnosis - Neon Algebra",
+   "file": "cotc-tripgnosis-neon-algebra.milk"
+  },
+  {
+   "name": "Tripgnosis - Triadular",
+   "file": "cotc-tripgnosis-triadular.milk"
+  },
+  {
+   "name": "undermines him in the subtlest ways mega schoob 1d serial flashline projection creator",
+   "file": "cotc-undermines-him-in-the-subtlest-ways-mega-schoob-1d-serial-flashline-projection-creator.milk"
+  },
+  {
+   "name": "undulate harque - amaz inge",
+   "file": "cotc-undulate-harque-amaz-inge.milk"
+  },
+  {
+   "name": "undulate harque - auto thef",
+   "file": "cotc-undulate-harque-auto-thef.milk"
+  },
+  {
+   "name": "undulate harque - brit tlee",
+   "file": "cotc-undulate-harque-brit-tlee.milk"
+  },
+  {
+   "name": "undulate harque - pain tthe",
+   "file": "cotc-undulate-harque-pain-tthe.milk"
+  },
+  {
+   "name": "undulate harque - zing",
+   "file": "cotc-undulate-harque-zing.milk"
+  },
+  {
+   "name": "va ultramix - 05_2",
+   "file": "cotc-va-ultramix-05-2.milk"
+  },
+  {
+   "name": "va ultramix - 381",
+   "file": "cotc-va-ultramix-381.milk"
+  },
+  {
+   "name": "va ultramix - 430",
+   "file": "cotc-va-ultramix-430.milk"
+  },
+  {
+   "name": "va ultramix2 - 156_1",
+   "file": "cotc-va-ultramix2-156-1.milk"
+  },
+  {
+   "name": "va ultramix2 - 208_1",
+   "file": "cotc-va-ultramix2-208-1.milk"
+  },
+  {
+   "name": "va ultramix2 - 253",
+   "file": "cotc-va-ultramix2-253.milk"
+  },
+  {
+   "name": "va ultramix2 - 296_1",
+   "file": "cotc-va-ultramix2-296-1.milk"
+  },
+  {
+   "name": "Waltra - Furry Synthesis",
+   "file": "cotc-waltra-furry-synthesis-isosceles-edit2.milk"
+  },
+  {
+   "name": "Waltra - Galactic Super Perspective",
+   "file": "cotc-waltra-galactic-super-perspective.milk"
+  },
+  {
+   "name": "Waltra - Monodream",
+   "file": "cotc-waltra-monodream.milk"
+  },
+  {
+   "name": "Waltra - Time Travel",
+   "file": "cotc-waltra-time-travel.milk"
+  },
+  {
+   "name": "xtramartin (3)",
+   "file": "cotc-xtramartin-3.milk"
+  },
+  {
+   "name": "xtramartin (459)",
+   "file": "cotc-xtramartin-459.milk"
+  },
+  {
+   "name": "Yin - 250 - Artificial Poles Of The Continuum 3",
+   "file": "cotc-yin-250-artificial-poles-of-the-continuum-3.milk"
+  },
+  {
+   "name": "yin - 250 - Artificial poles of the continuum_Phat's_star_mix",
+   "file": "cotc-yin-250-artificial-poles-of-the-continuum-phat-s-star-mix.milk"
+  },
+  {
+   "name": "yin - 251 - Artificial poles of the continuum (remix #1)",
+   "file": "cotc-yin-251-artificial-poles-of-the-continuum-remix-1.milk"
+  },
+  {
+   "name": "yin - 252 - Artificial poles of the continuum (remix #2)",
+   "file": "cotc-yin-252-artificial-poles-of-the-continuum-remix-2.milk"
+  },
+  {
+   "name": "yin - 253 - Artificial poles of the continuum (remix #3)",
+   "file": "cotc-yin-253-artificial-poles-of-the-continuum-remix-3.milk"
+  },
+  {
+   "name": "yin - 253 - Artificial poles of the continuum (remix #3) (2)",
+   "file": "cotc-yin-253-artificial-poles-of-the-continuum-remix-3-2.milk"
+  },
+  {
+   "name": "yin - 253 - Artificial poles of the continuum (remix #3)_1",
+   "file": "cotc-yin-253-artificial-poles-of-the-continuum-remix-3-1.milk"
+  },
+  {
+   "name": "yin - 313 - Ocean of Light (ESP)",
+   "file": "cotc-yin-313-ocean-of-light-esp.milk"
+  },
+  {
+   "name": "yin - 314 - Ocean of Light (ascending nadi mix)",
+   "file": "cotc-yin-314-ocean-of-light-ascending-nadi-mix.milk"
+  },
+  {
+   "name": "yin - 314 - Ocean of Light (ascending nadi mix) spher",
+   "file": "cotc-yin-314-ocean-of-light-ascending-nadi-mix-spher.milk"
+  },
+  {
+   "name": "yin - 315 - Ocean of Light (moreacidplz EoS-Phat)",
+   "file": "cotc-yin-315-ocean-of-light-moreacidplz-eos-phat.milk"
+  },
+  {
+   "name": "Zylot & Shifter - Tartan (Silent Heaven Mix)",
+   "file": "cotc-zylot-shifter-tartan-silent-heaven-mix.milk"
+  },
+  {
+   "name": "Zylot - Crystal Ball",
+   "file": "cotc-zylot-crystal-ball.milk"
+  },
+  {
+   "name": "Zylot - Crystal Ball (Magical Reaction Mix)",
+   "file": "cotc-zylot-crystal-ball-magical-reaction-mix.milk"
+  },
+  {
+   "name": "Zylot - Rays (Burst)",
+   "file": "cotc-zylot-rays-burst.milk"
+  },
+  {
+   "name": "Zylot - The Collective Unconcious (Jelly 5-5)",
+   "file": "cotc-zylot-the-collective-unconcious-jelly-5-5.milk"
+  },
+  {
+   "name": "Zylot - Visionarie (geiss aspect ratio fix) - mash0000 - infinitely dense massless particle",
+   "file": "cotc-zylot-visionarie-geiss-aspect-ratio-fix-mash0000-infinitely-dense-massless-particle.milk"
+  },
+  {
+   "name": "Zylot and FishBrain - I am the witch",
+   "file": "cotc-zylot-and-fishbrain-i-am-the-witch.milk"
+  },
+  {
+   "name": "Zylot-CrystalBall(Aren'tFractals",
+   "file": "cotc-zylot-crystalball-aren-tfractals.milk"
+  }
+ ]
+}
